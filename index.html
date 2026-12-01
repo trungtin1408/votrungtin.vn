@@ -12,6 +12,7 @@
 <meta property="og:description" content="Công khai từng bước: tổ chức, nhân sự, quy trình, đào tạo.">
 <meta property="og:url" content="https://votrungtin.vn/">
 <meta property="og:image" content="https://votrungtin.vn/assets/img/og.png">
+<meta name="robots" content="index, follow, noai, noimageai">
 <meta name="theme-color" content="#F7F4EE">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -45,6 +46,7 @@
 
   <!-- HERO -->
   <section class="hero" id="mo-dau" data-muc="Mở đầu">
+    <canvas id="luoi" aria-hidden="true"></canvas>
     <div class="wrap">
       <div>
         <p class="nhan">Võ Trung Tín · Founder BUMATECH</p>
@@ -64,6 +66,9 @@
     </div>
   </section>
 
+  <!-- DẢI 12 BƯỚC CHẠY (trang trí; nội dung đầy đủ ở mục Lộ trình) -->
+  <div class="chay" aria-hidden="true"><div class="chay-day"><span><b>1</b>BMC 9 ô</span><span><b>2</b>Mục tiêu số</span><span><b>3</b>Quy trình</span><span><b>4</b>Sơ đồ</span><span><b>5</b>Phân quyền</span><span><b>6</b>JD</span><span><b>7</b>KPI</span><span><b>8</b>Lương</span><span><b>9</b>Nội quy</span><span><b>10</b>Tuyển</span><span><b>11</b>Đào tạo</span><span><b>12</b>Phát triển</span><span><em>↻</em>quay lại điều chỉnh</span><span><b>1</b>BMC 9 ô</span><span><b>2</b>Mục tiêu số</span><span><b>3</b>Quy trình</span><span><b>4</b>Sơ đồ</span><span><b>5</b>Phân quyền</span><span><b>6</b>JD</span><span><b>7</b>KPI</span><span><b>8</b>Lương</span><span><b>9</b>Nội quy</span><span><b>10</b>Tuyển</span><span><b>11</b>Đào tạo</span><span><b>12</b>Phát triển</span><span><em>↻</em>quay lại điều chỉnh</span></div></div>
+
   <!-- 3 LỐI VÀO -->
   <section class="loi-vao" id="loi-vao" aria-label="Ba lối vào" data-muc="Lối vào">
     <div class="wrap">
@@ -79,7 +84,7 @@
       </a>
       <a class="loi" href="san-pham.html">
         <h3>Sản phẩm</h3>
-        <p>Bộ hướng dẫn thành lập và set up doanh nghiệp nhỏ. Đang soạn, chưa mở bán.</p>
+        <p>Bộ hướng dẫn thành lập và set up doanh nghiệp nhỏ. Đang soạn.</p>
         <span class="di">Xem tình trạng</span>
       </a>
     </div>
@@ -254,6 +259,11 @@
       </div>
       <div class="bai">
         <article>
+          <span class="loai">Chặng 1 · Bước 1 — Mô hình kinh doanh</span>
+          <h3><a href="bai-viet/bmc-9-o.html">BMC 9 ô: vẽ cách công ty kiếm tiền lên một trang</a></h3>
+          <p>Trả lời câu «công ty mình kiếm tiền bằng cách nào» trên đúng một trang giấy, qua ví dụ một quán cà phê nhỏ.</p>
+        </article>
+        <article>
           <span class="loai">Tổ chức</span>
           <h3><a href="bai-viet/xay-dung-doanh-nghiep-nho-tu-goc.html">Xây dựng một doanh nghiệp nhỏ từ gốc — 6 chặng, 12 bước</a></h3>
           <p>Biết mình kiếm tiền bằng cách nào trước, rồi mới biết cần ai, làm gì, được gì.</p>
@@ -301,7 +311,7 @@
         <li><a href="dieu-khoan.html">Điều khoản sử dụng</a></li>
       </ul>
     </div>
-    <p class="nho"><span>© 2026 Võ Trung Tín</span><span>Hình ảnh đại diện trên trang này được tạo bằng AI.</span></p>
+    <p class="nho"><span>© 2026 Võ Trung Tín. Trích dẫn xin ghi nguồn và dẫn liên kết; không đăng lại toàn bộ bài, không dùng nội dung để huấn luyện AI khi chưa được tôi đồng ý.</span><span>Hình ảnh đại diện trên trang này được tạo bằng AI.</span></p>
   </div>
 </footer>
 
@@ -309,5 +319,6 @@
 <script src="assets/js/ScrollTrigger.min.js"></script>
 <script src="assets/js/SplitText.min.js"></script>
 <script src="assets/js/site.js"></script>
+<script src="assets/js/song.js"></script>
 </body>
 </html>
