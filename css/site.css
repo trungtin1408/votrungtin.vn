@@ -536,7 +536,8 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .bv .mau p{font-size:16.5px;margin-bottom:10px}
 .bv .mau .ba-y li{font-size:16.5px}
 .bv-tq{margin:0 0 8px}
-.bv-chang{margin-top:44px}
+.bv-chang{margin-top:44px;padding:0}
+.bv-chang:last-child{margin-bottom:8px}
 .bv-chang > h2{font-size:26px;display:flex;flex-direction:column;gap:6px;margin:0 0 14px}
 .bv-chang > h2 span{font:600 14px/1 var(--body);color:var(--dong-dam)}
 .bv-chang .bv-ds li{padding:20px 0}
