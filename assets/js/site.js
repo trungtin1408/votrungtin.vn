@@ -104,8 +104,8 @@
     });
 
     /* 5. Khối đăng ký mở ra từ trái như kéo ngăn kéo — một lần */
-    gsap.from('.dang-ky', { clipPath: 'inset(0 100% 0 0)', duration: 1.1, ease: 'power3.inOut', scrollTrigger: { trigger: '.dang-ky', start: 'top 85%', once: true } });
-    gsap.from('.dang-ky > *', { autoAlpha: 0, y: 12, duration: 0.7, stagger: 0.15, delay: 0.55, ease: E, scrollTrigger: { trigger: '.dang-ky', start: 'top 85%', once: true } });
+    if (document.querySelector('.dang-ky')) gsap.from('.dang-ky', { clipPath: 'inset(0 100% 0 0)', duration: 1.1, ease: 'power3.inOut', scrollTrigger: { trigger: '.dang-ky', start: 'top 85%', once: true } });
+    if (document.querySelector('.dang-ky')) gsap.from('.dang-ky > *', { autoAlpha: 0, y: 12, duration: 0.7, stagger: 0.15, delay: 0.55, ease: E, scrollTrigger: { trigger: '.dang-ky', start: 'top 85%', once: true } });
 
     /* 7. Lộ trình: trục vàng đồng chạy xuống theo cuộn, 12 bước hiện lần lượt theo đúng thứ tự */
     gsap.from('#lt-day', { scaleY: 0, ease: 'none', scrollTrigger: { trigger: '.lt-ds', start: 'top 75%', end: 'bottom 55%', scrub: 0.5 } });
