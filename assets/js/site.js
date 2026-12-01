@@ -14,7 +14,7 @@
 
   /* ---------- Form đăng ký: CHƯA nối dịch vụ gửi thư ---------- */
   var f = document.getElementById('form-dk'), bao = document.getElementById('bao');
-  f.addEventListener('submit', function (e) {
+  if (f) f.addEventListener('submit', function (e) {
     e.preventDefault();
     var em = f.email.value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { bao.textContent = 'Bạn kiểm tra lại địa chỉ email giúp tôi.'; f.email.focus(); return; }
