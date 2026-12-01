@@ -375,3 +375,10 @@ body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
   .kenh-ds .lien{grid-column:2;justify-self:start}
   .tt-dau{padding-top:40px}
 }
+
+/* khối đăng ký khi form chưa mở */
+.sap-mo-kenh p{color:#d9d6cf;font-size:15.5px;margin:0 0 14px}
+.sap-mo-kenh .nut{background:transparent;border-color:#8a8c8f;color:var(--nga)}
+.sap-mo-kenh .nut:before{background:var(--dong)}
+.sap-mo-kenh .nut:hover{color:var(--than);border-color:var(--dong);background:transparent}
+.bai:has(> article:only-child){grid-template-columns:minmax(0,560px)}
