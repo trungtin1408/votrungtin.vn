@@ -28,6 +28,36 @@
     mls.forEach(function (l) { var h = document.getElementById(l.getAttribute('href').slice(1)); if (h) io.observe(h); });
   }
 
+  /* 0c. Điện thoại, máy tính bảng: mục lục thành thanh dính ngay dưới đầu trang, chạm để mở danh sách */
+  var dau = document.querySelector('.dau');
+  if (dau) {
+    var doDau = function () { document.documentElement.style.setProperty('--dau-h', dau.offsetHeight + 'px'); };
+    doDau();
+    if ('ResizeObserver' in window) new ResizeObserver(doDau).observe(dau); else window.addEventListener('resize', doDau);
+  }
+  var ml = document.querySelector('.bv > .ml');
+  if (ml && mls.length) {
+    var mlNut = document.createElement('button');
+    mlNut.type = 'button'; mlNut.className = 'ml-nut'; mlNut.setAttribute('aria-expanded', 'false');
+    mlNut.innerHTML = '<span class="ml-nut-td">Mục lục</span><span class="ml-nut-muc"></span><span class="ml-nut-so"></span><i aria-hidden="true"></i>';
+    ml.insertBefore(mlNut, ml.firstChild);
+    ml.classList.add('co-nut');
+    var mlMuc = mlNut.querySelector('.ml-nut-muc'), mlSo = mlNut.querySelector('.ml-nut-so');
+    var mlCap = function () {
+      var i = -1;
+      for (var k = 0; k < mls.length; k++) if (mls[k].classList.contains('dang')) i = k;
+      mlMuc.textContent = i < 0 ? mls.length + ' phần · chạm để chọn' : mls[i].textContent;
+      mlSo.textContent = i < 0 ? '' : (i + 1) + '/' + mls.length;
+    };
+    var mlDong = function () { ml.classList.remove('mo'); mlNut.setAttribute('aria-expanded', 'false'); };
+    mlNut.addEventListener('click', function () { mlNut.setAttribute('aria-expanded', String(ml.classList.toggle('mo'))); });
+    mls.forEach(function (l) { l.addEventListener('click', mlDong); });
+    document.addEventListener('click', function (e) { if (!ml.contains(e.target)) mlDong(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') mlDong(); });
+    if ('MutationObserver' in window) mls.forEach(function (l) { new MutationObserver(mlCap).observe(l, { attributes: true, attributeFilter: ['class'] }); });
+    mlCap();
+  }
+
   var giam = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var chuot = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   if (giam) return;
