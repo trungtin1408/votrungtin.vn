@@ -593,3 +593,11 @@ body{overflow-x:clip}
   .kenh a:hover{border-color:#6b6d70;color:inherit}
   .truoc-sau a:hover{border-color:var(--ke)}
 }
+
+/* ---------- v0.8.6: ô «Công cụ» trong bài, dòng công cụ + bài đọc kèm ở trang Tài liệu ---------- */
+.bv .cong-cu{margin:28px 0;padding:16px 20px 16px 22px;background:#fff;border:1px solid var(--ke);box-shadow:inset 3px 0 0 var(--dong)}
+.bv .cong-cu p{margin:0;font-size:16.5px;line-height:1.65}
+.bv .cong-cu b{color:var(--dong-dam)}
+.bo .bo-phu{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:10px;font-size:14.5px;color:var(--mo)}
+.bo .bo-phu b{font-weight:600;color:var(--nau);margin-right:8px}
+.bo .bo-phu a{color:var(--than)}
