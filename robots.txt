@@ -1,5 +1,5 @@
 # votrungtin.vn
-# Công cụ tìm kiếm và người đọc: được vào toàn bộ trang.
+# Công cụ tìm kiếm và người đọc: được vào toàn bộ trang, trừ thư mục tệp tài liệu (gửi qua email).
 # Bot thu thập dữ liệu để huấn luyện AI: không được dùng nội dung trang này.
 
 User-agent: GPTBot
@@ -21,4 +21,6 @@ User-agent: AI2Bot
 Disallow: /
 
 User-agent: *
+Disallow: /tai-lieu/
+Disallow: /tai-ve/
 Allow: /
