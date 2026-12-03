@@ -29,3 +29,22 @@
       .from('.tt-dau .wrap, .bv header', { '--ke': 0, duration: 0.9, ease: 'power2.inOut' }, 0.3);
   });
 })();
+
+/* v0.9.0: nút lên đầu trang */
+(function () {
+  var b = document.createElement('button');
+  b.type = 'button'; b.className = 'len-dau'; b.setAttribute('aria-label', 'Lên đầu trang'); b.hidden = true;
+  b.innerHTML = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16V4M4.5 9.5L10 4l5.5 5.5"/></svg>';
+  document.body.appendChild(b);
+  var hien = false;
+  function cap() {
+    var h = window.scrollY > 600;
+    if (h !== hien) { hien = h; b.hidden = false; b.classList.toggle('hien', h); if (!h) setTimeout(function () { if (!hien) b.hidden = true; }, 220); }
+  }
+  window.addEventListener('scroll', cap, { passive: true });
+  b.addEventListener('click', function () {
+    var r = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: r ? 'auto' : 'smooth' });
+  });
+  cap();
+})();
