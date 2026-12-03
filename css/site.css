@@ -679,3 +679,13 @@ body{overflow-x:clip}
 @media (prefers-reduced-motion:reduce){.bz-the{transition:none}}
 .bz{padding:0}.bz .wrap{padding-top:22px}
 .tt-gon .tt-dan{max-width:none;text-wrap:wrap}
+
+/* v0.9.0: nút lên đầu trang */
+.len-dau{position:fixed;right:16px;bottom:16px;z-index:30;width:48px;height:48px;border-radius:50%;border:1px solid var(--dong);background:var(--than);color:var(--nga);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(8px);transition:opacity .2s,transform .2s,background .2s;box-shadow:0 2px 8px rgba(47,49,51,.25)}
+.len-dau.hien{opacity:1;transform:none}
+.len-dau:hover{background:var(--dong)}
+.len-dau:focus-visible{outline:3px solid var(--dong);outline-offset:3px}
+@media (min-width:900px){.len-dau{right:28px;bottom:28px}}
+@media (prefers-reduced-motion:reduce){.len-dau{transition:none}}
+.len-dau[hidden]{display:none}
+.len-dau:not(.hien){pointer-events:none}
