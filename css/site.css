@@ -617,3 +617,8 @@ body{overflow-x:clip}
 .bv .td-doc{font-size:15.5px;color:var(--mo)}
 .bv table.td-bang{min-width:640px}
 @media (max-width:999px){.bv .td-muc{scroll-margin-top:calc(var(--dau-h,72px) + 76px)}}
+
+/* ---------- v0.8.8: loạt «Con số của chủ doanh nghiệp» (bài 14–19) ---------- */
+.bv thead tr.so-cot th{font:400 12.5px/1.2 var(--body);color:var(--mo);padding-top:0;border-bottom:2px solid var(--than)}
+.bv thead tr:has(+ tr.so-cot) th{border-bottom:0;padding-bottom:3px}
+.bv .tl-hop.tl-chua{border-left:3px solid var(--dong)}
