@@ -1,0 +1,26 @@
+# votrungtin.vn
+# Công cụ tìm kiếm và người đọc: được vào toàn bộ trang, trừ thư mục tệp tài liệu (gửi qua email).
+# Bot thu thập dữ liệu để huấn luyện AI: không được dùng nội dung trang này.
+
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: omgili
+User-agent: omgilibot
+User-agent: ImagesiftBot
+User-agent: AI2Bot
+Disallow: /
+
+User-agent: *
+Disallow: /tai-lieu/
+Disallow: /tai-ve/
+Allow: /
