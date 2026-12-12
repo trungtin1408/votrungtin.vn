@@ -50,22 +50,25 @@ ml('account', '2839325');
     <div class="wrap">
       <p class="nhan">Bài viết</p>
       <h1>Tìm đúng bài bạn đang cần</h1>
-      <p class="tt-dan">40 bài về xây dựng hệ thống vận hành cho doanh nghiệp nhỏ. Đọc từ bài 1, hoặc tìm theo chủ đề.</p>
+      <p class="tt-dan">46 bài về xây dựng hệ thống vận hành cho doanh nghiệp nhỏ. Đọc từ bài 1, hoặc tìm theo chủ đề.</p>
     </div>
   </header>
   <section class="bz">
     <div class="wrap">
       <div class="bz-hero">
         <div class="bz-hl">
-          <p class="nhan">Loạt mới · 3 bài</p>
-          <h2>Ba quy luật cho người làm chủ</h2>
-          <p>Ba quy luật triết học về sự thay đổi, kể qua một quán cà phê: khi nào mọi thứ đổi hẳn, vì sao nó đổi, và bỏ cách cũ thì giữ lại gì.</p>
-          <a class="nut" href="them-vai-ly-quan-bong-roi.html">Đọc từ bài 38</a>
+          <p class="nhan">Loạt mới · 6 bài</p>
+          <h2>Bán hàng và giữ khách</h2>
+          <p>Từ lúc khách bước vào lần đầu đến lúc thành khách quen: họ mua vì điều gì, rơi ở đâu, gợi ý thêm món thế nào, xử lý phàn nàn ra sao và bán cho văn phòng.</p>
+          <a class="nut" href="khach-mua-vi-dieu-gi.html">Đọc từ bài 41</a>
         </div>
         <ol class="bz-hr">
-          <li><a href="them-vai-ly-quan-bong-roi.html"><span class="bz-so">38</span><span>Thêm vài ly mỗi giờ, quán bỗng rối</span></a></li>
-          <li><a href="khach-ngoi-lau-dieu-quan-muon-va-so.html"><span class="bz-so">39</span><span>Khách ngồi lâu: điều quán muốn và điều quán sợ</span></a></li>
-          <li><a href="bo-cach-cu-dung-bo-cai-hay.html"><span class="bz-so">40</span><span>Bỏ cách cũ, đừng bỏ luôn cái hay</span></a></li>
+          <li><a href="khach-mua-vi-dieu-gi.html"><span class="bz-so">41</span><span>Khách của bạn mua vì điều gì?</span></a></li>
+          <li><a href="khach-roi-o-dau.html"><span class="bz-so">42</span><span>Khách rơi ở đâu trước khi thành khách quen?</span></a></li>
+          <li><a href="goi-y-them-mot-mon.html"><span class="bz-so">43</span><span>Gợi ý thêm một món mà không chèo kéo</span></a></li>
+          <li><a href="khach-quen-dang-gia-bao-nhieu.html"><span class="bz-so">44</span><span>Một khách quen đáng giá bao nhiêu?</span></a></li>
+          <li><a href="khach-phan-nan-bon-buoc.html"><span class="bz-so">45</span><span>Khách phàn nàn: bốn bước và một cuốn sổ</span></a></li>
+          <li><a href="ban-cho-van-phong.html"><span class="bz-so">46</span><span>Bán cho văn phòng: chốt đơn chưa phải là xong</span></a></li>
         </ol>
       </div>
       <p class="bz-moi">Mới đến? <a href="bmc-9-o.html">Đọc từ bài 1</a> hoặc xem <a href="xay-dung-doanh-nghiep-nho-tu-goc.html">bản đồ cả lộ trình: 6 chặng, 12 bước</a>.</p>
@@ -76,12 +79,13 @@ ml('account', '2839325');
           <button type="button" id="bz-xoa" hidden aria-label="Xoá ô tìm">×</button>
         </div>
         <div class="bz-chips" role="group" aria-label="Lọc theo nhóm">
-          <button type="button" class="bz-chip" data-loc="tat-ca" aria-pressed="true">Tất cả · 40</button>
+          <button type="button" class="bz-chip" data-loc="tat-ca" aria-pressed="true">Tất cả · 46</button>
           <button type="button" class="bz-chip" data-loc="lo-trinh" aria-pressed="false">Lộ trình · 13</button>
           <button type="button" class="bz-chip" data-loc="con-so" aria-pressed="false">Con số · 6</button>
           <button type="button" class="bz-chip" data-loc="xuong" aria-pressed="false">Xưởng · 6</button>
           <button type="button" class="bz-chip" data-loc="lai-ai" aria-pressed="false">AI · 6</button>
           <button type="button" class="bz-chip" data-loc="triet-hoc" aria-pressed="false">Triết học · 9</button>
+          <button type="button" class="bz-chip" data-loc="ban-hang" aria-pressed="false">Bán hàng · 6</button>
         </div>
         <p id="bz-tb" class="bz-tb" aria-live="polite"></p>
       </div>
@@ -364,6 +368,48 @@ ml('account', '2839325');
             <span class="bz-nhan">Bài 40 · Loạt Quy luật · Phủ định của phủ định</span>
             <span class="bz-ten">Bỏ cách cũ, đừng bỏ luôn cái hay</span>
             <span class="bz-mo">Hồi mới mở, chủ quán nhớ từng khách quen uống gì.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="ban-hang">
+          <a class="bz-the" href="khach-mua-vi-dieu-gi.html">
+            <span class="bz-nhan">Bài 41 · Loạt Bán hàng · Hiểu khách</span>
+            <span class="bz-ten">Khách của bạn mua vì điều gì?</span>
+            <span class="bz-mo">Hỏi chủ quán khách đến vì sao, câu trả lời thường là «cà phê ngon».</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="ban-hang">
+          <a class="bz-the" href="khach-roi-o-dau.html">
+            <span class="bz-nhan">Bài 42 · Loạt Bán hàng · Đường đi của khách</span>
+            <span class="bz-ten">Khách rơi ở đâu trước khi thành khách quen?</span>
+            <span class="bz-mo">Muốn bán thêm, phản xạ thường là tìm thêm khách mới: phát tờ rơi, chạy quảng cáo.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="ban-hang">
+          <a class="bz-the" href="goi-y-them-mot-mon.html">
+            <span class="bz-nhan">Bài 43 · Loạt Bán hàng · Bán thêm tại quầy</span>
+            <span class="bz-ten">Gợi ý thêm một món mà không chèo kéo</span>
+            <span class="bz-mo">Khách đã đứng ở quầy, đã quyết định mua.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="ban-hang">
+          <a class="bz-the" href="khach-quen-dang-gia-bao-nhieu.html">
+            <span class="bz-nhan">Bài 44 · Loạt Bán hàng · Giữ khách</span>
+            <span class="bz-ten">Một khách quen đáng giá bao nhiêu?</span>
+            <span class="bz-mo">Một sinh viên đổi sang quán khác, chủ quán chỉ thấy mất một ly hôm đó.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="ban-hang">
+          <a class="bz-the" href="khach-phan-nan-bon-buoc.html">
+            <span class="bz-nhan">Bài 45 · Loạt Bán hàng · Xử lý phàn nàn</span>
+            <span class="bz-ten">Khách phàn nàn: bốn bước và một cuốn sổ</span>
+            <span class="bz-mo">«Ly này ngọt quá.» Bạn đứng quầy có thể cãi, có thể đi hỏi chủ quán, hoặc đổi ngay trong một phút.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="ban-hang">
+          <a class="bz-the" href="ban-cho-van-phong.html">
+            <span class="bz-nhan">Bài 46 · Loạt Bán hàng · Bán cho tổ chức</span>
+            <span class="bz-ten">Bán cho văn phòng: chốt đơn chưa phải là xong</span>
+            <span class="bz-mo">Một văn phòng hỏi đặt nước mỗi sáng.</span>
           </a>
         </li>
       </ul>
