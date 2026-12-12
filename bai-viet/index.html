@@ -50,25 +50,23 @@ ml('account', '2839325');
     <div class="wrap">
       <p class="nhan">Bài viết</p>
       <h1>Tìm đúng bài bạn đang cần</h1>
-      <p class="tt-dan">46 bài về xây dựng hệ thống vận hành cho doanh nghiệp nhỏ. Đọc từ bài 1, hoặc tìm theo chủ đề.</p>
+      <p class="tt-dan">50 bài về xây dựng hệ thống vận hành cho doanh nghiệp nhỏ. Đọc từ bài 1, hoặc tìm theo chủ đề.</p>
     </div>
   </header>
   <section class="bz">
     <div class="wrap">
       <div class="bz-hero">
         <div class="bz-hl">
-          <p class="nhan">Loạt mới · 6 bài</p>
-          <h2>Bán hàng và giữ khách</h2>
-          <p>Từ lúc khách bước vào lần đầu đến lúc thành khách quen: họ mua vì điều gì, rơi ở đâu, gợi ý thêm món thế nào, xử lý phàn nàn ra sao và bán cho văn phòng.</p>
-          <a class="nut" href="khach-mua-vi-dieu-gi.html">Đọc từ bài 41</a>
+          <p class="nhan">Loạt mới · 4 bài</p>
+          <h2>Tuyển và dạy người mới</h2>
+          <p>Trước khi tuyển thì đếm giờ thiếu, viết tin cho đúng người nộp, dạy việc trong bốn bước, rồi quyết định giữ hay dừng khi hết thử việc.</p>
+          <a class="nut" href="thieu-nguoi-hay-thieu-cach-xep-viec.html">Đọc từ bài 47</a>
         </div>
         <ol class="bz-hr">
-          <li><a href="khach-mua-vi-dieu-gi.html"><span class="bz-so">41</span><span>Khách của bạn mua vì điều gì?</span></a></li>
-          <li><a href="khach-roi-o-dau.html"><span class="bz-so">42</span><span>Khách rơi ở đâu trước khi thành khách quen?</span></a></li>
-          <li><a href="goi-y-them-mot-mon.html"><span class="bz-so">43</span><span>Gợi ý thêm một món mà không chèo kéo</span></a></li>
-          <li><a href="khach-quen-dang-gia-bao-nhieu.html"><span class="bz-so">44</span><span>Một khách quen đáng giá bao nhiêu?</span></a></li>
-          <li><a href="khach-phan-nan-bon-buoc.html"><span class="bz-so">45</span><span>Khách phàn nàn: bốn bước và một cuốn sổ</span></a></li>
-          <li><a href="ban-cho-van-phong.html"><span class="bz-so">46</span><span>Bán cho văn phòng: chốt đơn chưa phải là xong</span></a></li>
+          <li><a href="thieu-nguoi-hay-thieu-cach-xep-viec.html"><span class="bz-so">47</span><span>Thiếu người hay thiếu cách xếp việc?</span></a></li>
+          <li><a href="tin-tuyen-dung-nguoi-nop.html"><span class="bz-so">48</span><span>Tin tuyển viết sao để đúng người nộp?</span></a></li>
+          <li><a href="day-viec-bon-buoc.html"><span class="bz-so">49</span><span>Dạy một việc trong bốn bước</span></a></li>
+          <li><a href="thu-viec-giu-hay-dung.html"><span class="bz-so">50</span><span>Hết thử việc: giữ hay dừng?</span></a></li>
         </ol>
       </div>
       <p class="bz-moi">Mới đến? <a href="bmc-9-o.html">Đọc từ bài 1</a> hoặc xem <a href="xay-dung-doanh-nghiep-nho-tu-goc.html">bản đồ cả lộ trình: 6 chặng, 12 bước</a>.</p>
@@ -79,13 +77,14 @@ ml('account', '2839325');
           <button type="button" id="bz-xoa" hidden aria-label="Xoá ô tìm">×</button>
         </div>
         <div class="bz-chips" role="group" aria-label="Lọc theo nhóm">
-          <button type="button" class="bz-chip" data-loc="tat-ca" aria-pressed="true">Tất cả · 46</button>
+          <button type="button" class="bz-chip" data-loc="tat-ca" aria-pressed="true">Tất cả · 50</button>
           <button type="button" class="bz-chip" data-loc="lo-trinh" aria-pressed="false">Lộ trình · 13</button>
           <button type="button" class="bz-chip" data-loc="con-so" aria-pressed="false">Con số · 6</button>
           <button type="button" class="bz-chip" data-loc="xuong" aria-pressed="false">Xưởng · 6</button>
           <button type="button" class="bz-chip" data-loc="lai-ai" aria-pressed="false">AI · 6</button>
           <button type="button" class="bz-chip" data-loc="triet-hoc" aria-pressed="false">Triết học · 9</button>
           <button type="button" class="bz-chip" data-loc="ban-hang" aria-pressed="false">Bán hàng · 6</button>
+          <button type="button" class="bz-chip" data-loc="tuyen-day" aria-pressed="false">Tuyển và dạy · 4</button>
         </div>
         <p id="bz-tb" class="bz-tb" aria-live="polite"></p>
       </div>
@@ -410,6 +409,34 @@ ml('account', '2839325');
             <span class="bz-nhan">Bài 46 · Loạt Bán hàng · Bán cho tổ chức</span>
             <span class="bz-ten">Bán cho văn phòng: chốt đơn chưa phải là xong</span>
             <span class="bz-mo">Một văn phòng hỏi đặt nước mỗi sáng.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="tuyen-day">
+          <a class="bz-the" href="thieu-nguoi-hay-thieu-cach-xep-viec.html">
+            <span class="bz-nhan">Bài 47 · Loạt Tuyển và dạy · Trước khi tuyển</span>
+            <span class="bz-ten">Thiếu người hay thiếu cách xếp việc?</span>
+            <span class="bz-mo">Ca tối lúc nào cũng hụt, ai cũng than mệt, chủ quán định đăng tin tuyển.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="tuyen-day">
+          <a class="bz-the" href="tin-tuyen-dung-nguoi-nop.html">
+            <span class="bz-nhan">Bài 48 · Loạt Tuyển và dạy · Tìm ứng viên</span>
+            <span class="bz-ten">Tin tuyển viết sao để đúng người nộp?</span>
+            <span class="bz-mo">«Cần tuyển nhân viên pha chế, năng động, nhiệt tình, lương thoả thuận.» Tin kiểu này ai đọc cũng được mà không ai thấy là dành cho mình.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="tuyen-day">
+          <a class="bz-the" href="day-viec-bon-buoc.html">
+            <span class="bz-nhan">Bài 49 · Loạt Tuyển và dạy · Dạy việc</span>
+            <span class="bz-ten">Dạy một việc trong bốn bước</span>
+            <span class="bz-mo">Người kèm pha nhanh một ly, nói «thấy chưa?», người mới gật đầu.</span>
+          </a>
+        </li>
+        <li class="bz-li" data-nhom="tuyen-day">
+          <a class="bz-the" href="thu-viec-giu-hay-dung.html">
+            <span class="bz-nhan">Bài 50 · Loạt Tuyển và dạy · Thử việc</span>
+            <span class="bz-ten">Hết thử việc: giữ hay dừng?</span>
+            <span class="bz-mo">Sắp hết thử việc, chủ quán hỏi pha chế trưởng: «Bạn đó được không?».</span>
           </a>
         </li>
       </ul>
