@@ -13,12 +13,13 @@
 <meta property="og:url" content="https://votrungtin.vn/">
 <meta property="og:image" content="https://votrungtin.vn/assets/img/og.png">
 <meta name="robots" content="index, follow, noai, noimageai">
-<meta name="theme-color" content="#F7F4EE">
+<meta name="theme-color" content="#26282A">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/lora-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/bvp-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css?v=0.8.8">
+<link rel="stylesheet" href="css/giao-dien.css?v=1.0.0">
 <!-- MailerLite Universal -->
 <script>
 (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
@@ -30,14 +31,14 @@ ml('account', '2839325');
 <!-- End MailerLite Universal -->
 </head>
 <body>
-<nav class="thuoc" id="thuoc" aria-label="Các mục của trang"><i id="thuoc-day"></i></nav>
 <a class="skip" href="#noi-dung">Đến nội dung chính</a>
 
 <header class="dau" id="dau">
   <div class="wrap">
     <a class="logo" href="./" aria-label="Võ Trung Tín — trang chủ">
-      <img src="assets/img/chu-ky-vang-dong.svg" alt="Võ Trung Tín" width="190" height="40">
+      <img src="assets/img/chu-ky-nga.svg" alt="Võ Trung Tín" width="190" height="40">
     </a>
+    <div class="phai"><a class="nut vang nut-dt" href="#dang-ky">Nhận mẫu</a>
     <details class="dt" id="dt">
       <summary class="mo-menu">Menu</summary>
       <nav class="menu" aria-label="Điều hướng chính">
@@ -47,192 +48,54 @@ ml('account', '2839325');
         <a href="san-pham.html">Sản phẩm</a>
         <a href="video-nhac.html">Video &amp; nhạc</a>
         <a href="gioi-thieu.html">Giới thiệu</a>
-        <a class="nut chinh" href="#dang-ky">Nhận mẫu miễn phí</a>
+        <a class="nut vang" href="#dang-ky">Nhận mẫu miễn phí</a>
       </nav>
-    </details>
+    </details></div>
   </div>
 </header>
 
 <main id="noi-dung">
-
-  <!-- HERO -->
-  <section class="hero" id="mo-dau" data-muc="Mở đầu">
-    <canvas id="luoi" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <div>
-        <p class="nhan">Võ Trung Tín · Founder BUMATECH</p>
-        <h1>Xây&nbsp;dựng hệ&nbsp;thống vận&nbsp;hành từ&nbsp;14&nbsp;người</h1>
-        <p class="phu-de">— công khai từng bước</p>
-        <p class="dan">Tôi ghi lại cách mình dựng tổ chức, nhân sự, quy trình và đào tạo cho một công ty sản xuất nhỏ. Mỗi bài một ý chính, một ví dụ thật, một việc bạn làm được ngay.</p>
-        <div class="hang-nut">
-          <a class="nut chinh" href="#lo-trinh">Xem lộ trình 6 chặng</a>
-          <a class="nut phu" href="#dang-ky">Nhận tám bộ mẫu qua email</a>
-        </div>
-        <p class="ky"><i class="ky-ke"></i><span>Dành cho chủ doanh nghiệp nhỏ, quản lý cấp trung và người đang khởi nghiệp</span></p>
-      </div>
-      <figure class="khung-anh">
-        <span class="vien"></span><span class="khuon"><img id="anh-hero" src="assets/img/vo-trung-tin-ban-lam-viec.jpg" alt="Võ Trung Tín ngồi bên bàn làm việc với cuốn sổ tay" width="960" height="1200" fetchpriority="high"></span>
-        <figcaption class="nhan-ai">Hình ảnh tạo bằng AI</figcaption>
-      </figure>
-    </div>
+  <section class="m-hero">
+    <img class="anh-nen" src="assets/img/vo-trung-tin-xuong.jpg" alt="Võ Trung Tín đứng trong nhà xưởng" width="1672" height="941" fetchpriority="high">
+    <div class="wrap"><div class="chu-hero">
+      <p class="nhan">Võ Trung Tín · Founder BUMATECH</p>
+      <h1>Xây&nbsp;dựng hệ&nbsp;thống vận&nbsp;hành từ&nbsp;14&nbsp;người</h1>
+      <p class="phu-de">— công khai từng bước</p>
+      <p class="dan">Tôi ghi lại cách mình dựng tổ chức, nhân sự, quy trình và đào tạo cho một công ty sản xuất nhỏ. Mỗi bài một ý chính, một ví dụ thật, một việc bạn làm được ngay.</p>
+      <div class="hang-nut"><a class="nut vang" href="#dang-ky">Nhận chín bộ mẫu qua email</a><a class="nut vien-sang" href="#lo-trinh">Xem lộ trình 6 chặng</a></div>
+      <p class="cho-ai">Dành cho chủ doanh nghiệp nhỏ, quản lý cấp trung và người đang khởi nghiệp</p>
+    </div></div>
+    <span class="nhan-ai">Hình ảnh tạo bằng AI</span>
   </section>
+  <section class="m-loi" aria-label="Ba lối vào"><div class="wrap"><a href="#bai-viet"><h3>Đọc</h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><p>Bài viết về quản trị, vận hành và những điều tôi học được khi làm chủ một công ty nhỏ.</p></a><a href="tai-lieu.html"><h3>Tải tài liệu</h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><p>Chín bộ mẫu Word và Excel điền được, theo lộ trình, con số, xưởng và AI. Miễn phí.</p></a><a href="san-pham.html"><h3>Sản phẩm</h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg><p>Bộ hướng dẫn thành lập và set up doanh nghiệp nhỏ. Đang soạn.</p></a></div></section>
 
-  <!-- DẢI 12 BƯỚC CHẠY (trang trí; nội dung đầy đủ ở mục Lộ trình) -->
-  <div class="chay" aria-hidden="true"><div class="chay-day"><span><b>1</b>BMC 9 ô</span><span><b>2</b>Mục tiêu số</span><span><b>3</b>Quy trình</span><span><b>4</b>Sơ đồ</span><span><b>5</b>Phân quyền</span><span><b>6</b>JD</span><span><b>7</b>KPI</span><span><b>8</b>Lương</span><span><b>9</b>Nội quy</span><span><b>10</b>Tuyển</span><span><b>11</b>Đào tạo</span><span><b>12</b>Phát triển</span><span><em>↻</em>quay lại điều chỉnh</span><span><b>1</b>BMC 9 ô</span><span><b>2</b>Mục tiêu số</span><span><b>3</b>Quy trình</span><span><b>4</b>Sơ đồ</span><span><b>5</b>Phân quyền</span><span><b>6</b>JD</span><span><b>7</b>KPI</span><span><b>8</b>Lương</span><span><b>9</b>Nội quy</span><span><b>10</b>Tuyển</span><span><b>11</b>Đào tạo</span><span><b>12</b>Phát triển</span><span><em>↻</em>quay lại điều chỉnh</span></div></div>
+  <section id="bai-viet"><div class="wrap">
+    <div class="m-tieu"><div><p class="nhan">Loạt mới · 4 bài</p><h2>Tuyển và dạy người mới</h2></div><a class="lien" href="bai-viet/index.html">Tất cả 50 bài viết</a></div>
+    <div class="m-moi"><a class="the lon" href="bai-viet/thieu-nguoi-hay-thieu-cach-xep-viec.html"><span class="bia"><img src="assets/img/bia-47.jpg" alt="" width="880" height="495" loading="lazy"></span><span class="chu"><span class="loai">Bài 47 · Trước khi tuyển</span><h3>Thiếu người hay thiếu cách xếp việc?</h3><p>Ca tối lúc nào cũng hụt, ai cũng than mệt, chủ quán định đăng tin tuyển.</p></span></a><div class="cot"><a class="the ngang" href="bai-viet/tin-tuyen-dung-nguoi-nop.html"><span class="bia"><img src="assets/img/bia-48.jpg" alt="" width="880" height="495" loading="lazy"></span><span class="chu"><span class="loai">Bài 48 · Tìm ứng viên</span><h3>Tin tuyển viết sao để đúng người nộp?</h3></span></a><a class="the ngang" href="bai-viet/day-viec-bon-buoc.html"><span class="bia"><img src="assets/img/bia-49.jpg" alt="" width="880" height="495" loading="lazy"></span><span class="chu"><span class="loai">Bài 49 · Dạy việc</span><h3>Dạy một việc trong bốn bước</h3></span></a><a class="the ngang" href="bai-viet/thu-viec-giu-hay-dung.html"><span class="bia"><img src="assets/img/bia-50.jpg" alt="" width="880" height="495" loading="lazy"></span><span class="chu"><span class="loai">Bài 50 · Thử việc</span><h3>Hết thử việc: giữ hay dừng?</h3></span></a></div></div>
+    <div class="m-tieu"><div><p class="nhan">Mới đến?</p><h2>Đọc từ đây</h2></div></div>
+    <div class="luoi3"><a class="the " href="bai-viet/bmc-9-o.html"><span class="bia"><img src="assets/img/bia-01.jpg" alt="" width="880" height="495" loading="lazy"></span><span class="chu"><span class="loai">Bài 1 · Chặng 1 · Mô hình kinh doanh</span><h3>BMC 9 ô: vẽ cách công ty kiếm tiền lên một trang</h3><p>Trả lời câu «công ty mình kiếm tiền bằng cách nào» trên đúng một trang giấy, qua ví dụ một quán cà phê nhỏ.</p></span></a><a class="the " href="bai-viet/tu-bmc-ra-con-so.html"><span class="bia"><img src="assets/img/bia-02.jpg" alt="" width="880" height="495" loading="lazy"></span><span class="chu"><span class="loai">Bài 2 · Chặng 2 · Chiến lược và mục tiêu số</span><h3>Từ BMC ra con số: doanh thu, sản lượng, dòng tiền 12 tháng</h3><p>Kiếm bao nhiêu, phải làm ra bao nhiêu, tiền có kịp quay vòng không: đi từ 9 ô sang một bảng mục tiêu 12 tháng.</p></span></a><a class="the " href="bai-viet/quy-trinh-truoc-so-do-sau.html"><span class="bia"><img src="assets/img/bia-03.jpg" alt="" width="880" height="495" loading="lazy"></span><span class="chu"><span class="loai">Bài 3 · Chặng 3 · Sơ đồ tổ chức</span><h3>Vẽ quy trình trước, vẽ sơ đồ sau</h3><p>Có mục tiêu số rồi, câu hỏi tiếp theo là: công việc phải chảy qua những khâu nào để ra được con số đó? Trước khi vẽ sơ đồ tổ chức, hãy vẽ bản đồ quy trình.</p></span></a></div>
+  </div></section>
 
-  <!-- 3 LỐI VÀO -->
-  <section class="loi-vao" id="loi-vao" aria-label="Ba lối vào" data-muc="Lối vào">
-    <div class="wrap">
-      <a class="loi" href="#lo-trinh">
-        <h3>Đọc</h3>
-        <p>Bài viết về quản trị, vận hành và những điều tôi học được khi làm chủ một công ty nhỏ.</p>
-        <span class="di">Xem bài viết</span>
-      </a>
-      <a class="loi" href="tai-lieu.html">
-        <h3>Tải tài liệu</h3>
-        <p>Tám bộ mẫu Word và Excel điền được, theo lộ trình, con số và xưởng. Miễn phí.</p>
-        <span class="di">Xem kho tài liệu</span>
-      </a>
-      <a class="loi" href="san-pham.html">
-        <h3>Sản phẩm</h3>
-        <p>Bộ hướng dẫn thành lập và set up doanh nghiệp nhỏ. Đang soạn.</p>
-        <span class="di">Xem tình trạng</span>
-      </a>
+  <section class="m-lt" id="lo-trinh"><div class="wrap">
+    <div class="m-tieu" style="margin:0"><h2>Xây dựng một doanh nghiệp nhỏ từ gốc: 6 chặng, 12 bước</h2><p>Nhiều chủ doanh nghiệp bắt đầu bằng việc vẽ sơ đồ tổ chức rồi đi tuyển người. Thứ tự đúng là ngược lại: biết mình kiếm tiền bằng cách nào trước, rồi mới biết cần ai, làm gì, được gì.</p></div>
+    <ol class="m-chang"><li><div class="ten"><span>Chặng 1</span><h3>Mô hình kinh doanh</h3></div><ol class="m-buoc"><li><a href="bai-viet/bmc-9-o.html"><b>1</b>BMC 9 ô</a></li></ol></li><li><div class="ten"><span>Chặng 2</span><h3>Chiến lược và mục tiêu số</h3></div><ol class="m-buoc"><li><a href="bai-viet/tu-bmc-ra-con-so.html"><b>2</b>Mục tiêu số</a></li></ol></li><li><div class="ten"><span>Chặng 3</span><h3>Sơ đồ tổ chức</h3></div><ol class="m-buoc"><li><a href="bai-viet/quy-trinh-truoc-so-do-sau.html"><b>3</b>Quy trình</a></li><li><a href="bai-viet/nguoi-giu-may-chiec-mu.html"><b>4</b>Sơ đồ</a></li><li><a href="bai-viet/ai-lam-ai-duyet.html"><b>5</b>Phân quyền</a></li><li><a href="bai-viet/jd-cong-ty-nho.html"><b>6</b>JD</a></li><li><a href="bai-viet/kpi-khong-de-phat.html"><b>7</b>KPI</a></li><li><a href="bai-viet/luong-thuong-noi-ro-truoc.html"><b>8</b>Lương</a></li><li><a href="bai-viet/noi-quy-va-ky-luat.html"><b>9</b>Nội quy</a></li></ol></li><li><div class="ten"><span>Chặng 4</span><h3>Tuyển dụng</h3></div><ol class="m-buoc"><li><a href="bai-viet/tuyen-theo-chan-dung.html"><b>10</b>Tuyển</a></li></ol></li><li><div class="ten"><span>Chặng 5</span><h3>Đào tạo</h3></div><ol class="m-buoc"><li><a href="bai-viet/tuan-dau-nguoi-moi.html"><b>11</b>Đào tạo</a></li></ol></li><li><div class="ten"><span>Chặng 6</span><h3>Phát triển</h3></div><ol class="m-buoc"><li><a href="bai-viet/giu-nguoi-gioi-chia-tay-tu-te.html"><b>12</b>Phát triển</a></li></ol></li></ol>
+    <div class="m-vong"><svg viewBox="0 0 800 44" preserveAspectRatio="none" fill="none" stroke="currentColor" aria-hidden="true"><path d="M778 2v28H22V4" vector-effect="non-scaling-stroke" stroke-width="2" stroke-dasharray="6 6"/><path d="M15 12l7-9 7 9" vector-effect="non-scaling-stroke" stroke-width="2"/></svg><p><b>Vòng lặp.</b> Kết quả KPI, đánh giá và lý do nghỉ việc quay về điều chỉnh bước 2 đến bước 9 mỗi năm (hoặc mỗi quý). Hệ thống không làm một lần là xong — nó được tinh chỉnh liên tục.</p></div>
+    <p class="chan-lt"><a class="nut vien-sang" href="bai-viet/xay-dung-doanh-nghiep-nho-tu-goc.html">Đọc đủ 12 bước</a></p>
+  </div></section>
+
+  <section class="m-tl" id="tai-lieu"><div class="wrap">
+    <div class="m-tieu"><div><p class="nhan" style="color:#6f5330">Kho tài liệu miễn phí</p><h2>Chín bộ mẫu miễn phí</h2></div><p>Bộ nào cũng có mẫu điền được, cách dùng và ví dụ minh hoạ để bạn đối chiếu khi điền.</p></div>
+    <div class="hop">
+      <ul class="m-bo"><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="9" y="22" width="7" height="20" fill="#EBDFC9"/><rect x="17" y="22" width="7" height="9" fill="#EBDFC9"/><rect x="17" y="33" width="7" height="9" fill="#EBDFC9"/><rect x="25" y="22" width="6" height="20" fill="#B08D57"/><rect x="32" y="22" width="6" height="9" fill="#EBDFC9"/><rect x="32" y="33" width="6" height="9" fill="#EBDFC9"/><rect x="39" y="22" width="5" height="20" fill="#EBDFC9"/><rect x="9" y="44" width="17" height="9" fill="#EBDFC9"/><rect x="27" y="44" width="17" height="9" fill="#EBDFC9"/></svg><div><span>Chặng 1 · Mô hình kinh doanh</span><h3>Mẫu BMC 9 ô một trang</h3><p>Vẽ mô hình kinh doanh lên một trang để cả đội đọc hiểu trong 5 phút.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="9" y="22" width="14" height="5" fill="#EBDFC9"/><rect x="25" y="22" width="8" height="5" fill="#EBDFC9"/><rect x="35" y="22" width="9" height="5" fill="#EBDFC9"/><rect x="9" y="30" width="14" height="5" fill="#EBDFC9"/><rect x="25" y="30" width="8" height="5" fill="#EBDFC9"/><rect x="35" y="30" width="9" height="5" fill="#EBDFC9"/><rect x="9" y="38" width="14" height="5" fill="#EBDFC9"/><rect x="25" y="38" width="8" height="5" fill="#EBDFC9"/><rect x="35" y="38" width="9" height="5" fill="#EBDFC9"/><rect x="9" y="46" width="14" height="5" fill="#EBDFC9"/><rect x="25" y="46" width="8" height="5" fill="#EBDFC9"/><rect x="35" y="46" width="9" height="5" fill="#B08D57"/></svg><div><span>Chặng 2 · Mục tiêu số</span><h3>Bảng mục tiêu 12 tháng</h3><p>Doanh thu, sản lượng, dòng tiền và kiểm tra SMART trên một bảng tính.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="20" y="21" width="13" height="8" fill="#B08D57"/><rect x="26" y="29" width="1.5" height="6" fill="#2F3133"/><rect x="13" y="35" width="27" height="1.5" fill="#2F3133"/><rect x="8" y="38" width="11" height="8" fill="#EBDFC9"/><rect x="21" y="38" width="11" height="8" fill="#EBDFC9"/><rect x="34" y="38" width="11" height="8" fill="#EBDFC9"/></svg><div><span>Chặng 3 · Sơ đồ tổ chức</span><h3>Bộ tổ chức cho công&nbsp;ty dưới 30 người</h3><p>Quy trình, định biên, phân quyền, KPI, JD, lương thưởng, nội quy.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="9" y="23" width="20" height="3" fill="#EBDFC9"/><circle cx="33" cy="24.5" r="1.8" fill="#B08D57"/><circle cx="38" cy="24.5" r="1.8" fill="#EBDFC9"/><circle cx="43" cy="24.5" r="1.8" fill="#EBDFC9"/><rect x="9" y="31" width="20" height="3" fill="#EBDFC9"/><circle cx="33" cy="32.5" r="1.8" fill="#B08D57"/><circle cx="38" cy="32.5" r="1.8" fill="#B08D57"/><circle cx="43" cy="32.5" r="1.8" fill="#EBDFC9"/><rect x="9" y="39" width="20" height="3" fill="#EBDFC9"/><circle cx="33" cy="40.5" r="1.8" fill="#B08D57"/><circle cx="38" cy="40.5" r="1.8" fill="#B08D57"/><circle cx="43" cy="40.5" r="1.8" fill="#B08D57"/><rect x="9" y="47" width="20" height="3" fill="#EBDFC9"/><circle cx="33" cy="48.5" r="1.8" fill="#B08D57"/><circle cx="38" cy="48.5" r="1.8" fill="#EBDFC9"/><circle cx="43" cy="48.5" r="1.8" fill="#EBDFC9"/></svg><div><span>Chặng 4 · Tuyển dụng</span><h3>Bộ phỏng vấn tuyển dụng</h3><p>Phiếu chấm và 18 câu hỏi STAR theo năng lực trong JD.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="9" y="22" width="7" height="7" fill="#B08D57"/><rect x="18" y="22" width="7" height="7" fill="#EBDFC9"/><rect x="27" y="22" width="7" height="7" fill="#EBDFC9"/><rect x="36" y="22" width="7" height="7" fill="#EBDFC9"/><rect x="9" y="31" width="7" height="7" fill="#EBDFC9"/><rect x="18" y="31" width="7" height="7" fill="#EBDFC9"/><rect x="27" y="31" width="7" height="7" fill="#B08D57"/><rect x="36" y="31" width="7" height="7" fill="#EBDFC9"/><rect x="9" y="40" width="7" height="7" fill="#EBDFC9"/><rect x="18" y="40" width="7" height="7" fill="#EBDFC9"/><rect x="27" y="40" width="7" height="7" fill="#EBDFC9"/><rect x="36" y="40" width="7" height="7" fill="#EBDFC9"/><rect x="9" y="49" width="7" height="7" fill="#EBDFC9"/><rect x="18" y="49" width="7" height="7" fill="#EBDFC9"/><rect x="27" y="49" width="7" height="7" fill="#EBDFC9"/><rect x="36" y="49" width="7" height="7" fill="#B08D57"/></svg><div><span>Chặng 5 · Đào tạo</span><h3>Bộ hội nhập nhân viên mới</h3><p>Ngày đầu, tuần đầu và kế hoạch 30-60-90 ngày cho người mới.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="9" y="44" width="8" height="9" fill="#EBDFC9"/><rect x="18" y="37" width="8" height="16" fill="#EBDFC9"/><rect x="27" y="30" width="8" height="23" fill="#EBDFC9"/><rect x="36" y="22" width="8" height="31" fill="#B08D57"/></svg><div><span>Chặng 6 · Phát triển</span><h3>Lộ trình thăng tiến và phiếu nghỉ việc</h3><p>Giữ người giỏi, chia tay tử tế, điều chỉnh theo vòng PDCA.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="9" y="40" width="6" height="13" fill="#EBDFC9"/><rect x="17" y="34" width="6" height="19" fill="#EBDFC9"/><rect x="25" y="37" width="6" height="16" fill="#EBDFC9"/><rect x="33" y="26" width="6" height="27" fill="#B08D57"/><rect x="9" y="54" width="34" height="1" fill="#2F3133"/></svg><div><span>Theo loạt bài · Con số</span><h3>Bộ con số chủ doanh nghiệp</h3><p>Giá vốn, hoà vốn, dòng tiền 13 tuần và báo cáo một trang trên Excel.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><rect x="9" y="22" width="6" height="6" fill="#B08D57"/><path d="M10.5 25l1.6 1.7 2.6-3.2" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="18" y="23.5" width="25" height="3" fill="#EBDFC9"/><rect x="9" y="31" width="6" height="6" fill="#B08D57"/><path d="M10.5 34l1.6 1.7 2.6-3.2" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="18" y="32.5" width="25" height="3" fill="#EBDFC9"/><rect x="9" y="40" width="6" height="6" fill="#B08D57"/><path d="M10.5 43l1.6 1.7 2.6-3.2" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="18" y="41.5" width="25" height="3" fill="#EBDFC9"/><rect x="9" y="49" width="6" height="6" fill="#B08D57"/><path d="M10.5 52l1.6 1.7 2.6-3.2" fill="none" stroke="#fff" stroke-width="1.2"/><rect x="18" y="50.5" width="25" height="3" fill="#EBDFC9"/></svg><div><span>Theo loạt bài · Xưởng</span><h3>Bộ xưởng có hệ thống</h3><p>5S, SOP đứng máy, kiểm tra chất lượng, rủi ro và tồn kho.</p></div></li><li><svg viewBox="0 0 52 66" aria-hidden="true"><path d="M1 1h38l12 12v52H1z" fill="#fff" stroke="#2F3133" stroke-width="1.4"/><path d="M39 1v12h12" fill="#EBDFC9" stroke="#2F3133" stroke-width="1.4"/><rect x="9" y="10" width="22" height="4" fill="#2F3133"/><circle cx="13" cy="26" r="3.6" fill="#EBDFC9"/><rect x="18.5" y="25.4" width="12" height="1.2" fill="#2F3133"/><rect x="33" y="22.4" width="8" height="7.2" fill="#B08D57"/><circle cx="13" cy="37" r="3.6" fill="#EBDFC9"/><rect x="18.5" y="36.4" width="12" height="1.2" fill="#2F3133"/><rect x="33" y="33.4" width="8" height="7.2" fill="#EBDFC9"/><circle cx="13" cy="48" r="3.6" fill="#EBDFC9"/><rect x="18.5" y="47.4" width="12" height="1.2" fill="#2F3133"/><rect x="33" y="44.4" width="8" height="7.2" fill="#EBDFC9"/></svg><div><span>Theo loạt bài · AI</span><h3>Bộ công&nbsp;ty lai AI</h3><p>Chọn việc giao AI, SOP dùng chung cho người và AI, báo cáo tuần, RACI và sổ sự cố.</p></div></li></ul>
+      <div class="m-form" id="dang-ky"><h3>Nhận chín bộ mẫu miễn phí</h3><p>Điền họ tên và email, tôi gửi chín bộ mẫu Word và Excel vào hộp thư của bạn, kèm thư báo khi có bản cập nhật.</p>
+        <div class="ml-embedded" data-form="qRHzFM"></div><noscript><p>Ô đăng ký cần bật JavaScript. Bạn cũng có thể viết cho tôi qua <a href="mailto:tin@votrungtin.vn">tin@votrungtin.vn</a>.</p></noscript>
+        <p class="nho-dk">Bạn rút đăng ký được bất cứ lúc nào bằng liên kết ở cuối mỗi thư. Xem <a href="chinh-sach-bao-mat.html">chính sách bảo mật</a>.</p></div>
     </div>
-  </section>
+  </div></section>
 
-  <!-- LỘ TRÌNH 6 CHẶNG — 12 BƯỚC (nội dung của Tin) -->
-  <section class="lt" id="lo-trinh" data-muc="Lộ trình">
-    <div class="wrap">
-      <div class="lt-dau">
-        <h2>Xây dựng một doanh nghiệp nhỏ từ gốc: 6 chặng, 12 bước</h2>
-        <p>Nhiều chủ doanh nghiệp bắt đầu bằng việc vẽ sơ đồ tổ chức rồi đi tuyển người. Thứ tự đúng là ngược lại: biết mình kiếm tiền bằng cách nào trước, rồi mới biết cần ai, làm gì, được gì.</p>
-      </div>
-      <ol class="lt-ds">
-        <i class="lt-truc" aria-hidden="true"><i id="lt-day"></i></i>
-        <li class="chang">
-          <span class="c-so">Chặng 1</span>
-          <h3>Mô hình kinh doanh</h3>
-          <ol class="buoc-ds" start="1"><li><b>1</b>BMC 9 ô</li></ol>
-        </li>
-        <li class="chang">
-          <span class="c-so">Chặng 2</span>
-          <h3>Chiến lược và mục tiêu số</h3>
-          <ol class="buoc-ds" start="2"><li><b>2</b>Mục tiêu số</li></ol>
-        </li>
-        <li class="chang">
-          <span class="c-so">Chặng 3</span>
-          <h3>Sơ đồ tổ chức</h3>
-          <ol class="buoc-ds" start="3"><li><b>3</b>Quy trình</li><li><b>4</b>Sơ đồ</li><li><b>5</b>Phân quyền</li><li><b>6</b>JD</li><li><b>7</b>KPI</li><li><b>8</b>Lương</li><li><b>9</b>Nội quy</li></ol>
-        </li>
-        <li class="chang">
-          <span class="c-so">Chặng 4</span>
-          <h3>Tuyển dụng</h3>
-          <ol class="buoc-ds" start="10"><li><b>10</b>Tuyển</li></ol>
-        </li>
-        <li class="chang">
-          <span class="c-so">Chặng 5</span>
-          <h3>Đào tạo</h3>
-          <ol class="buoc-ds" start="11"><li><b>11</b>Đào tạo</li></ol>
-        </li>
-        <li class="chang">
-          <span class="c-so">Chặng 6</span>
-          <h3>Phát triển</h3>
-          <ol class="buoc-ds" start="12"><li><b>12</b>Phát triển</li></ol>
-        </li>
-      </ol>
-      <p class="lt-vong"><b>Vòng lặp.</b> Kết quả KPI, đánh giá và lý do nghỉ việc quay về điều chỉnh bước 2 đến bước 9 mỗi năm (hoặc mỗi quý). Hệ thống không làm một lần là xong — nó được tinh chỉnh liên tục.</p>
-      <a class="lien" href="bai-viet/xay-dung-doanh-nghiep-nho-tu-goc.html">Đọc đủ 12 bước</a>
-    </div>
-  </section>
-
-  <!-- TÀI LIỆU MIỄN PHÍ -->
-  <section id="tai-lieu" data-muc="Tài liệu">
-    <div class="wrap">
-      <div class="tieu">
-        <div>
-          <p class="nhan">Kho tài liệu miễn phí</p>
-          <h2>Tám bộ mẫu miễn phí</h2>
-        </div>
-        <p>Bộ nào cũng có mẫu điền được, cách dùng và ví dụ minh hoạ để bạn đối chiếu khi điền.</p>
-      </div>
-      <div class="luoi-tl">
-        <article class="tl">
-          <span class="ma">Chặng 1 · Mô hình kinh doanh</span>
-          <h3>Mẫu BMC 9 ô một trang</h3>
-          <p>Vẽ mô hình kinh doanh lên một trang để cả đội đọc hiểu trong 5 phút.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-        <article class="tl">
-          <span class="ma">Chặng 2 · Mục tiêu số</span>
-          <h3>Bảng mục tiêu 12 tháng</h3>
-          <p>Doanh thu, sản lượng, dòng tiền và kiểm tra SMART trên một bảng tính.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-        <article class="tl">
-          <span class="ma">Chặng 3 · Sơ đồ tổ chức</span>
-          <h3>Bộ tổ chức cho công ty dưới 30 người</h3>
-          <p>Quy trình, định biên, phân quyền, KPI, JD, lương thưởng, nội quy.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-        <article class="tl">
-          <span class="ma">Chặng 4 · Tuyển dụng</span>
-          <h3>Bộ phỏng vấn tuyển dụng</h3>
-          <p>Phiếu chấm và 18 câu hỏi STAR theo năng lực trong JD.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-        <article class="tl">
-          <span class="ma">Chặng 5 · Đào tạo</span>
-          <h3>Bộ hội nhập nhân viên mới</h3>
-          <p>Ngày đầu, tuần đầu và kế hoạch 30-60-90 ngày cho người mới.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-        <article class="tl">
-          <span class="ma">Chặng 6 · Phát triển</span>
-          <h3>Lộ trình thăng tiến và phiếu nghỉ việc</h3>
-          <p>Giữ người giỏi, chia tay tử tế, điều chỉnh theo vòng PDCA.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-        <article class="tl">
-          <span class="ma">Theo loạt bài · Con số</span>
-          <h3>Bộ con số chủ doanh nghiệp</h3>
-          <p>Giá vốn, hoà vốn, dòng tiền 13 tuần và báo cáo một trang trên Excel.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-        <article class="tl">
-          <span class="ma">Theo loạt bài · Xưởng</span>
-          <h3>Bộ xưởng có hệ thống</h3>
-          <p>5S, SOP đứng máy, kiểm tra chất lượng, rủi ro và tồn kho.</p>
-          <span class="tt tai"><a href="#dang-ky">Nhận qua email</a></span>
-        </article>
-      </div>
-      <p style="margin-top:22px"><a class="lien" href="tai-lieu.html">Xem cả tám bộ</a></p>
-
-      <div class="dk-ml" id="dang-ky">
-        <div class="dk-ml-loi">
-          <p class="nhan">Nhận qua email</p>
-          <h3>Nhận tám bộ mẫu miễn phí</h3>
-          <p>Điền họ tên và email, tôi gửi tám bộ mẫu Word và Excel vào hộp thư của bạn, kèm thư báo khi có bản cập nhật.</p>
-          <p class="dk-ml-nho">Bạn rút đăng ký được bất cứ lúc nào bằng liên kết ở cuối mỗi thư. Xem <a href="chinh-sach-bao-mat.html">chính sách bảo mật</a>.</p>
-        </div>
-        <div class="dk-ml-form">
-          <div class="ml-embedded" data-form="qRHzFM"></div>
-          <noscript><p>Ô đăng ký cần bật JavaScript. Bạn cũng có thể viết cho tôi qua <a href="mailto:tin@votrungtin.vn">tin@votrungtin.vn</a>.</p></noscript>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- GIỚI THIỆU -->
-  <section class="gt" id="gioi-thieu" data-muc="Giới thiệu">
-    <div class="wrap">
-      <figure class="anh">
-        <img id="anh-xuong" src="assets/img/vo-trung-tin-xuong.jpg" alt="Võ Trung Tín đứng trong nhà xưởng" width="1672" height="941" loading="lazy">
-        <figcaption class="nhan-ai">Hình ảnh tạo bằng AI</figcaption>
-      </figure>
-      <div>
-        <p class="nhan">Giới thiệu</p>
-        <h2>Tôi là Tín, người làm chủ một công ty sản xuất nhỏ</h2>
+  <section class="m-gt" id="gioi-thieu"><div class="wrap">
+    <figure><img src="assets/img/vo-trung-tin-ban-lam-viec.jpg" alt="Võ Trung Tín ngồi bên bàn làm việc với cuốn sổ tay" width="960" height="1200" loading="lazy"><figcaption class="nhan-ai">Hình ảnh tạo bằng AI</figcaption></figure>
+    <div><p class="nhan">Giới thiệu</p><h2 class="m-h2">Tôi là Tín, người làm chủ một công ty sản xuất nhỏ</h2>
         <p>Tôi lập BUMATECH năm 2015, làm vật liệu xây dựng. Công ty hiện khoảng 14 người, và tôi đang dựng cho nó một khung tổ chức đủ để lớn lên mà không rối.</p>
         <p>Trang này là sổ tay công khai của quá trình đó: cái gì tôi đã thử, cái gì chạy được, cái gì phải làm lại.</p>
         <div class="so-lieu">
@@ -240,79 +103,18 @@ ml('account', '2839325');
           <div><b data-dem="14">14</b><span>người hiện nay</span></div>
           <div><b data-dem="56">56</b><span>vị trí trong khung tổ chức</span></div>
         </div>
-        <a class="lien" href="gioi-thieu.html">Đọc thêm về tôi</a>
-      </div>
-    </div>
-  </section>
+        <a class="nut phu" href="gioi-thieu.html">Đọc thêm về tôi</a></div>
+    <div class="m-mang"><div><h3>Kinh doanh – quản trị</h3><p>Tổ chức, nhân sự, quy trình, đào tạo, KPI cho doanh nghiệp dưới 50 người.</p></div><div><h3>Triết lý sống</h3><p>Những điều tôi nghĩ về công việc, kỷ luật và cách sống sau nhiều năm làm chủ.</p></div><div><h3>Âm nhạc</h3><p>Phần riêng của tôi ngoài công việc, chia sẻ khi có dịp.</p></div></div>
+  </div></section>
 
-  <!-- 3 TRỤ NỘI DUNG -->
-  <section>
-    <div class="wrap">
-      <div class="tieu">
-        <div>
-          <p class="nhan">Tôi viết về</p>
-          <h2>Ba mảng nội dung</h2>
-        </div>
-      </div>
-      <div class="tru">
-        <article><i class="ke"></i>
-          <h3>Kinh doanh – quản trị</h3>
-          <p>Tổ chức, nhân sự, quy trình, đào tạo, KPI cho doanh nghiệp dưới 50 người.</p>
-        </article>
-        <article><i class="ke"></i>
-          <h3>Triết lý sống</h3>
-          <p>Những điều tôi nghĩ về công việc, kỷ luật và cách sống sau nhiều năm làm chủ.</p>
-        </article>
-        <article><i class="ke"></i>
-          <h3>Âm nhạc</h3>
-          <p>Phần riêng của tôi ngoài công việc, chia sẻ khi có dịp.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- BÀI VIẾT -->
-  <section id="bai-viet" style="padding-top:0" data-muc="Bài viết">
-    <div class="wrap">
-      <div class="tieu">
-        <div>
-          <p class="nhan">Bài viết mới</p>
-          <h2>Đọc từ đây</h2>
-        </div>
-        <a class="lien" href="bai-viet/index.html">Tất cả bài viết</a>
-      </div>
-      <div class="bai">
-        <article>
-          <span class="loai">Bản đồ lộ trình</span>
-          <h3><a href="bai-viet/xay-dung-doanh-nghiep-nho-tu-goc.html">Xây dựng một doanh nghiệp nhỏ từ gốc — 6 chặng, 12 bước</a></h3>
-          <p>Biết mình kiếm tiền bằng cách nào trước, rồi mới biết cần ai, làm gì, được gì.</p>
-        </article>
-        <article>
-          <span class="loai">Bài 1 · Chặng 1</span>
-          <h3><a href="bai-viet/bmc-9-o.html">BMC 9 ô: vẽ cách công ty kiếm tiền lên một trang</a></h3>
-          <p>Trả lời câu «công ty mình kiếm tiền bằng cách nào» trên đúng một trang giấy, qua ví dụ một quán cà phê nhỏ.</p>
-        </article>
-        <article>
-          <span class="loai">Bài 2 · Chặng 2</span>
-          <h3><a href="bai-viet/tu-bmc-ra-con-so.html">Từ BMC ra con số: doanh thu, sản lượng, dòng tiền 12 tháng</a></h3>
-          <p>Kiếm bao nhiêu, phải làm ra bao nhiêu, tiền có kịp quay vòng không: đi từ 9 ô sang một bảng mục tiêu 12 tháng.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- KÊNH -->
-  <section class="kenh" id="kenh" data-muc="Kênh">
-    <div class="wrap">
-      <h2>Video &amp; nhạc <em>— xem trên các kênh</em></h2>
-      <ul>
-        <!-- Icon: đặt tệp chính thức của từng nền tảng vào assets/img/ đúng tên bên dưới; thiếu tệp thì chỉ hiện chữ -->
+  <section class="m-vd" id="kenh"><div class="wrap">
+    <div class="m-tieu"><h2>Video &amp; nhạc</h2><ul class="m-kenh">
         <li><a href="https://www.youtube.com/@votrungtinvn" rel="me noopener" target="_blank"><img class="ic" src="assets/img/icon-youtube.svg" alt="" width="22" height="22" onerror="this.remove()">YouTube</a></li>
         <li><a href="https://www.tiktok.com/@votrungtin" rel="me noopener" target="_blank"><img class="ic" src="assets/img/icon-tiktok.svg" alt="" width="22" height="22" onerror="this.remove()">TikTok</a></li>
         <li><a href="https://www.facebook.com/votrung.tin.3" rel="me noopener" target="_blank"><img class="ic" src="assets/img/icon-facebook.svg" alt="" width="22" height="22" onerror="this.remove()">Facebook</a></li>
-      </ul>
-    </div>
-  </section>
+      </ul></div>
+    <div class="luoi3"><a class="the" href="https://www.youtube.com/watch?v=N1bJVNNzWS4" target="_blank" rel="noopener"><span class="bia"><img src="assets/img/bia-20.jpg" alt="" width="960" height="540" loading="lazy"><i class="phat"></i><span class="yt-tg">3 phút</span></span><span class="chu"><span class="loai">Video bài 20</span><h3>Thợ mất bao nhiêu giờ đi tìm đồ? 5S cho xưởng nhỏ</h3></span></a><a class="the" href="https://www.youtube.com/watch?v=C4P2iO1MAgA" target="_blank" rel="noopener"><span class="bia"><img src="assets/img/bia-16.jpg" alt="" width="960" height="540" loading="lazy"><i class="phat"></i><span class="yt-tg">3 phút</span></span><span class="chu"><span class="loai">Video bài 16</span><h3>Lãi trên sổ mà két vẫn cạn? Lập dòng tiền 13 tuần</h3></span></a><a class="the" href="https://www.youtube.com/watch?v=1w2t9zzZO7A" target="_blank" rel="noopener"><span class="bia"><img src="assets/img/bia-14.jpg" alt="" width="960" height="540" loading="lazy"><i class="phat"></i><span class="yt-tg">3 phút</span></span><span class="chu"><span class="loai">Video bài 14</span><h3>Món nào nuôi quán, món nào ăn lãi?</h3></span></a></div>
+  </div></section>
 </main>
 
 <footer class="chan">
@@ -345,10 +147,7 @@ ml('account', '2839325');
   </div>
 </footer>
 
-<script src="assets/js/gsap.min.js"></script>
-<script src="assets/js/ScrollTrigger.min.js"></script>
-<script src="assets/js/SplitText.min.js"></script>
-<script src="assets/js/site.js?v=0.8.8"></script>
-<script src="assets/js/song.js?v=0.8.8"></script>
+<script src="assets/js/giao-dien.js?v=1.0.0"></script>
+<script src="assets/js/song.js?v=0.9.0"></script>
 </body>
 </html>
