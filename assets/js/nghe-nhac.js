@@ -1,7 +1,7 @@
 /* votrungtin.vn — nút «Nghe nhạc» ở góc trang (15/12/2026). Mặc định tắt, khách bấm mới phát; nhớ lựa chọn, bài và đoạn đang nghe khi chuyển trang.
    Tệp này do build_pages.py dựng từ nguon_bai/nghe-nhac_mau.js và nguon_bai/nhac.json: sửa ở nguồn, đừng sửa ở site/. */
 (function () {
-  var DS = [{"slug": "den-con-sang-luc-nua-dem", "ten": "Đèn còn sáng lúc nửa đêm"}, {"slug": "sang-thu-hai", "ten": "Sáng thứ Hai"}, {"slug": "nguoi-o-lai-tu-hoi-con-nho", "ten": "Người ở lại từ hồi còn nhỏ"}], K = 'nghe-nhac', goc = new URL('../../', document.currentScript.src);
+  var DS = [{"slug": "den-con-sang-luc-nua-dem", "ten": "Đèn còn sáng lúc nửa đêm"}, {"slug": "sang-thu-hai", "ten": "Sáng thứ Hai"}, {"slug": "nguoi-o-lai-tu-hoi-con-nho", "ten": "Người ở lại từ hồi còn nhỏ"}, {"slug": "trao-mot-chiec-chia-khoa", "ten": "Trao một chiếc chìa khoá"}, {"slug": "hen-ngay-em-bao", "ten": "Hẹn ngày em báo"}, {"slug": "loi-xin-loi-sau-cuoc-hop", "ten": "Lời xin lỗi sau cuộc họp"}, {"slug": "hai-ca-mot-quay", "ten": "Hai ca, một quầy"}, {"slug": "ngay-dau-cua-nguoi-moi", "ten": "Ngày đầu của người mới"}], K = 'nghe-nhac', goc = new URL('../../', document.currentScript.src);
   var st = { bat: false, i: 0, t: 0 };
   try { var o = JSON.parse(localStorage.getItem(K)); if (o && typeof o.i === 'number') st = o; } catch (e) {}
   if (!(st.i >= 0 && st.i < DS.length)) st.i = 0;
@@ -45,6 +45,7 @@
     if (a && !a.paused && e.target.closest && e.target.closest('.yt-nut')) { a.pause(); st.bat = false; luu(); }
   });
   addEventListener('pagehide', function () { if (a) { st.t = Math.floor(a.currentTime); luu(); } });
+  function gon() { b.classList.toggle('gon', scrollY > 240); } addEventListener('scroll', gon, { passive: true }); gon();
   ve(false);
   if (st.bat) { nap(st.t); phat(); }
   window.ngheNhac = function (i) { chon(i, 0); };
