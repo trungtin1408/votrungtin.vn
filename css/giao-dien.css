@@ -311,3 +311,22 @@ a:hover > .bia .phat,.yt-nut:hover .phat{transform:scale(1.1)}
 /* cột bài hẹp hơn khi có hộp tài liệu: bảng thu đệm để không phải kéo ngang */
 @media (min-width:1180px){.bv .bang th,.bv .bang td{padding-left:11px;padding-right:11px}.bv .bang table{min-width:0}.bv .bang td{font-size:15.5px}}
 .m-bo li:last-child:nth-child(odd){grid-column:1/-1}@media (max-width:1000px){.m-bo li:last-child{grid-column:auto}}
+
+/* 15/12/2026: khối «Bài hát mới nhất» trên trang chủ */
+.m-nh{background:var(--dong-nhat)}
+.m-nh .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.m-nh h2{font-size:clamp(30px,3.4vw,44px);margin:6px 0 14px}
+.m-nh-gt{font:400 19px/1.6 var(--head);color:var(--than);max-width:40em}
+.m-nh-nut{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin:26px 0 0}
+.m-nh-ai{display:flex;gap:10px;align-items:flex-start;margin:22px 0 0;font-size:14px;line-height:1.5;color:#4e4a44}
+.m-nh-ai .nhan-ai{position:static;flex:none;padding:2px 8px;border-radius:4px;background:var(--than);color:var(--nga);font:600 12px/1.6 var(--body)}
+.m-nh-ds{list-style:none;margin:0 0 18px;padding:0;border-top:2px solid var(--than)}
+.m-nh-ds li{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(47,49,51,.18)}
+.m-nh-ds a{color:var(--than);text-decoration:none;font:500 19px/1.3 var(--head)}
+.m-nh-ds a:hover{color:var(--dong-dam)}
+.m-nh-ds span{font-size:14px;color:var(--mo);font-variant-numeric:tabular-nums}
+.m-nh-phat{width:44px;height:44px;border-radius:50%;border:0;background:var(--than);cursor:pointer;position:relative}
+.m-nh-phat:after{content:"";position:absolute;left:17px;top:13px;border-left:13px solid var(--dong-sang);border-top:9px solid transparent;border-bottom:9px solid transparent}
+.m-nh-phat:hover{background:var(--dong-dam)}
+.m-nh-phat:focus-visible{outline:3px solid var(--dong);outline-offset:3px}
+@media (max-width:900px){.m-nh .wrap{grid-template-columns:1fr;gap:36px}}

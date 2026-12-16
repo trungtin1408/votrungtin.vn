@@ -1,0 +1,20 @@
+/* votrungtin.vn — nút «Nghe nhạc» ở góc trái dưới (15/12/2026). Nút lên đầu trang ở góc phải. */
+.nn{position:fixed;left:16px;bottom:16px;z-index:30;display:flex;align-items:center;gap:2px;max-width:calc(100vw - 96px);padding:3px;border-radius:26px;background:var(--than2,#26282A);color:var(--nga);box-shadow:0 6px 20px rgba(0,0,0,.18);border:1px solid rgba(217,190,138,.45);font:500 14px/1 var(--body)}
+.nn button,.nn a{display:inline-flex;align-items:center;min-height:42px;border:0;background:none;color:inherit;font:inherit;cursor:pointer;border-radius:22px}
+.nn-nut{gap:9px;padding:0 15px 0 12px;white-space:nowrap}
+.nn-nut:hover,.nn-sau:hover{background:rgba(247,244,238,.1)}
+.nn-ic{display:inline-flex;align-items:flex-end;gap:2px;width:16px;height:15px}
+.nn-ic i{flex:1;height:5px;background:var(--dong-sang,#D9BE8A);border-radius:1px}
+.nn-ic i:nth-child(2){height:11px}.nn-ic i:nth-child(3){height:8px}
+.nn.nn-phat .nn-ic i{animation:nn-song .9s ease-in-out infinite alternate}
+.nn.nn-phat .nn-ic i:nth-child(2){animation-delay:-.3s}.nn.nn-phat .nn-ic i:nth-child(3){animation-delay:-.6s}
+@keyframes nn-song{from{height:3px}to{height:15px}}
+.nn-ten{padding:0 6px 0 10px;border-left:1px solid rgba(247,244,238,.2)!important;border-radius:0!important;color:var(--dong-sang,#D9BE8A)!important;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:220px;display:block!important;height:42px;min-height:0!important;line-height:42px!important;padding-top:0!important;padding-bottom:0!important}
+.nn-ten:hover{text-decoration:underline}
+.nn-ten[hidden],.nn-sau[hidden]{display:none!important}
+.nn-sau{width:42px;justify-content:center}
+.nn :focus-visible{outline:3px solid var(--dong-sang,#D9BE8A);outline-offset:1px}
+@media (min-width:900px){.nn{left:28px;bottom:28px}}
+@media (max-width:520px){.nn{font-size:13px}.nn-ten{max-width:min(150px,calc(100vw - 260px))}.nn-nut{padding:0 12px 0 10px}}
+@media (prefers-reduced-motion:reduce){.nn.nn-phat .nn-ic i{animation:none}}
+@media print{.nn{display:none}}
