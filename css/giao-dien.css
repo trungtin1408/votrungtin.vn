@@ -330,3 +330,9 @@ a:hover > .bia .phat,.yt-nut:hover .phat{transform:scale(1.1)}
 .m-nh-phat:hover{background:var(--dong-dam)}
 .m-nh-phat:focus-visible{outline:3px solid var(--dong);outline-offset:3px}
 @media (max-width:900px){.m-nh .wrap{grid-template-columns:1fr;gap:36px}}
+
+/* 16/12/2026: đồng bộ phông và canh đều. Lora chỉ cho tiêu đề, phụ đề và con số; mọi đoạn chữ dùng Be Vietnam Pro.
+   Đoạn văn và gạch đầu dòng canh đều hai bên; bảng, hộp công thức và lời bài hát giữ cách canh riêng. */
+main p,main li,main dd,main blockquote{text-align:justify;text-wrap:pretty}
+.bv .mo,.m-nh-gt{font-family:var(--body);font-weight:400;font-size:20px;line-height:1.65;color:var(--than)}
+@media (max-width:700px){.bv .mo,.m-nh-gt{font-size:18.5px}}

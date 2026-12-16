@@ -1,7 +1,7 @@
 /* votrungtin.vn — mục «Nhạc sau giờ làm» (15/12/2026). Nạp sau giao-dien.css, chỉ ở các trang trong /nhac/. */
 .nh .wrap{padding-top:8px}
 .nh-ds{list-style:none;margin:0;padding:0;border-top:2px solid var(--than)}
-.nh-the{display:grid;grid-template-columns:56px 1fr auto 44px;gap:18px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--ke);color:inherit;text-decoration:none;transition:background .2s}
+.nh-the{text-align:left;display:grid;grid-template-columns:56px 1fr auto 44px;gap:18px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--ke);color:inherit;text-decoration:none;transition:background .2s}
 .nh-so{font:500 28px/1 var(--head);color:var(--dong-dam)}
 .nh-ten{display:block;font:500 24px/1.25 var(--head);color:var(--than)}
 .nh-y{display:block;margin-top:6px;font-size:15.5px;line-height:1.5;color:#55504a}
@@ -11,11 +11,13 @@
 @media (hover:hover){.nh-the:hover{background:#efe7d8}.nh-the:hover .nh-ten{color:var(--dong-dam)}}
 .nh-phat{margin:0 0 34px;padding:22px 24px 18px;background:var(--than2);border-radius:var(--bo)}
 .nh-phat audio{display:block;width:100%;height:48px}
-.nh-phat figcaption{margin-top:10px;font-size:13.5px;color:#cfcac1}
-.nh .mo{font:400 clamp(20px,2vw,23px)/1.55 var(--head);color:var(--than);margin:0 0 40px}
+.nh-phat figcaption{margin-top:10px;font-size:14px;line-height:1.5;color:#cfcac1}
+.nh .mo{font:400 20px/1.65 var(--body);color:var(--than);margin:0 0 44px}
 .nh h2{font-size:30px;margin:0 0 20px}
-.nh-loi{columns:2 300px;column-gap:48px}
-.nh-doan{break-inside:avoid;margin:0 0 22px;font-size:17.5px;line-height:1.75;color:#3d3a36}
+.nh-loi{display:grid;grid-template-columns:1fr;align-items:start}
+@media (min-width:1100px){.nh-loi{grid-template-columns:1fr 1fr;column-gap:56px;width:min(1000px,calc(100vw - 64px))}}
+.nh-cot{min-width:0}
+.nh-doan{margin:0 0 24px;font-size:17px;line-height:1.75;color:#3d3a36;text-align:left!important;text-wrap:wrap}
 .nh-doan.dk{padding-left:16px;border-left:3px solid var(--dong-sang);font-style:italic;color:var(--than)}
 .nh-dk{display:block;font:600 12.5px/1.4 var(--body);font-style:normal;letter-spacing:.06em;text-transform:uppercase;color:var(--dong-dam);margin-bottom:4px}
 .nh-nguon{display:flex;gap:12px;align-items:flex-start;margin:36px 0 0;padding:16px 18px;background:var(--dong-nhat);border-radius:var(--bo);font-size:15px;line-height:1.55;color:#4e4a44}
@@ -29,4 +31,6 @@
   .nh-the{grid-template-columns:34px 1fr 40px;gap:12px;padding:18px 0}
   .nh-so{font-size:22px}.nh-ten{font-size:20px}.nh-tg{display:none}.nh-nghe{width:40px;height:40px}.nh-nghe:after{left:15px;top:11px}
   .nh-phat{padding:16px 14px 12px}
+  .nh .mo{font-size:18.5px}
+  .nh-doan{font-size:16.5px}
 }
