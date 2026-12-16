@@ -15,7 +15,11 @@
 .nh .mo{font:400 20px/1.65 var(--body);color:var(--than);margin:0 0 44px}
 .nh h2{font-size:30px;margin:0 0 20px}
 .nh-loi{display:grid;grid-template-columns:1fr;align-items:start}
-@media (min-width:1100px){.nh-loi{grid-template-columns:1fr 1fr;column-gap:56px;width:min(1000px,calc(100vw - 64px))}}
+@media (min-width:960px){.nh-loi{grid-template-columns:1fr 1fr;column-gap:48px}}
+/* 16/12/2026: trang nhạc dùng một cột giữa rộng 880px, đầu trang và thân trang thẳng một mép */
+@media (min-width:701px){
+  body.nhac .tt-dau .wrap,body.nhac .nh .wrap.hep{max-width:944px;margin-left:auto;margin-right:auto;padding-left:32px;padding-right:32px}
+}
 .nh-cot{min-width:0}
 .nh-doan{margin:0 0 24px;font-size:17px;line-height:1.75;color:#3d3a36;text-align:left!important;text-wrap:wrap}
 .nh-doan.dk{padding-left:16px;border-left:3px solid var(--dong-sang);font-style:italic;color:var(--than)}
@@ -34,3 +38,7 @@
   .nh .mo{font-size:18.5px}
   .nh-doan{font-size:16.5px}
 }
+.nh .nh-mua{font-size:24px;margin:56px 0 14px}
+.nh .nh-mua:first-child{margin-top:0}
+.nh-vd{margin:0 0 44px}
+.nh-vd .yt-nut{border-radius:var(--bo)}
