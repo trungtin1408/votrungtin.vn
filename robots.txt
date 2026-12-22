@@ -24,3 +24,5 @@ User-agent: *
 Disallow: /tai-lieu/
 Disallow: /tai-ve/
 Allow: /
+
+Sitemap: https://votrungtin.vn/sitemap.xml
