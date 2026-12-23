@@ -340,7 +340,11 @@ main p,main li,main dd,main blockquote{text-align:justify;text-wrap:pretty}
 .chan .dem-tong{grid-column:1/-1;text-align:center;font-size:14px;color:var(--nau);margin:0}
 .chan .dem-tong[hidden],.dem-bai[hidden]{display:none}
 .m-tg .dem-bai b{display:inline}
-.chan .dem-tong.ky{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;font-size:13px;line-height:1.4;color:var(--mo)}
-.chan .dem-tong.ky span{display:block;text-align:center}
-.chan .dem-tong.ky b{display:block;font-size:20px;color:var(--nau)}
-@media(max-width:700px){.chan .dem-tong.ky{display:grid;grid-template-columns:repeat(6,1fr);gap:14px 8px;padding-bottom:64px}.chan .dem-tong.ky span{grid-column:span 2}.chan .dem-tong.ky span:nth-child(n+4){grid-column:span 3}}
+/* Bảng lượt xem đầu chân trang (23/12/2026): nền than, số Lora, vạch thước xưởng ở mép trên */
+.chan .dem-tong.ky{order:-1;position:relative;overflow:hidden;display:grid;grid-template-columns:1.5fr repeat(4,1fr);align-items:end;margin-bottom:16px;padding:46px 44px 36px;border-radius:var(--bo);background:var(--than2);color:var(--bac);text-align:left;font-size:14.5px;line-height:1.4}
+.dem-tong.ky:before{content:"";position:absolute;inset:0 0 auto;height:14px;background:repeating-linear-gradient(90deg,var(--dong) 0 1px,transparent 1px 60px) 0 0/100% 14px no-repeat,repeating-linear-gradient(90deg,var(--dong) 0 1px,transparent 1px 12px) 0 0/100% 7px no-repeat;opacity:.75}
+.dem-tong.ky span{display:flex;flex-direction:column;gap:8px;padding-left:26px;border-left:1px solid #4a4c50}
+.dem-tong.ky b{font:600 32px/1 var(--head);color:var(--nga);font-variant-numeric:lining-nums tabular-nums}
+.dem-tong.ky .tong{padding-left:0;border-left:0;color:var(--nga);font-size:16px}
+.dem-tong.ky .tong b{font-size:72px;letter-spacing:-.02em;margin-left:-4px;font-variant-numeric:lining-nums proportional-nums;color:var(--dong-sang)}
+@media(max-width:900px){.chan .dem-tong.ky{grid-template-columns:repeat(2,1fr);gap:26px 0;padding:42px 26px 30px}.dem-tong.ky .tong{grid-column:1/-1}.dem-tong.ky .tong b{font-size:64px}.dem-tong.ky span:not(.tong){padding-left:18px}}
