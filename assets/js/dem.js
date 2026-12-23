@@ -28,10 +28,26 @@
       d[1] = Math.max(d[1], d[0]); d[2] = Math.max(d[2], d[0]); d[3] = Math.max(d[3], d[2]); d[4] = Math.max.apply(null, d);
       if (!d[4]) return;
       o.textContent = '';
-      ['Hôm nay', 'Tuần này', 'Tháng này', 'Năm nay', 'Tổng lượt xem'].forEach(function (ten, i) {
+      var o_so = [];
+      [['Tổng lượt xem trang', 4], ['Hôm nay', 0], ['Tuần này', 1], ['Tháng này', 2], ['Năm nay', 3]].forEach(function (k) {
         var s = document.createElement('span'), b = document.createElement('b');
-        b.textContent = so(d[i]); s.append(b, ten); o.append(s);
+        if (k[1] === 4) s.className = 'tong';
+        b.textContent = so(d[k[1]]); s.append(b, k[0]); o.append(s); o_so.push([b, d[k[1]]]);
       });
       o.classList.add('ky'); o.hidden = false;
+      /* Đếm lên một lần khi cuộn tới; máy bật «giảm chuyển động» thì hiện ngay */
+      if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var mat = new IntersectionObserver(function (e) {
+        if (!e[0].isIntersecting) return;
+        mat.disconnect();
+        var dau;
+        requestAnimationFrame(function chay(t) {
+          dau = dau || t;
+          var x = Math.min(1, (t - dau) / 1400), y = 1 - Math.pow(1 - x, 3);
+          o_so.forEach(function (k) { k[0].textContent = so(Math.round(k[1] * y)); });
+          if (x < 1) requestAnimationFrame(chay);
+        });
+      }, { threshold: .4 });
+      mat.observe(o);
     });
 })();
