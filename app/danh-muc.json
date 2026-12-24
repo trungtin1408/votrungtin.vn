@@ -1,0 +1,839 @@
+{
+ "albums": [
+  {
+   "id": "qua-ngo-don-mui",
+   "ten": "Qua Ngọ, đón Mùi",
+   "loai": "Album rap Xuân Đinh Mùi",
+   "bia": "album-qua-ngo-don-mui",
+   "bai": [
+    {
+     "id": "so-cuoi-nam",
+     "ten": "Sổ cuối năm",
+     "luc": "Nhìn lại một năm khó",
+     "giay": 237,
+     "bia": "bai-9",
+     "am": "https://votrungtin.vn/nhac/so-cuoi-nam.mp3",
+     "ke": "",
+     "loi": [],
+     "ra": "2027-01-23T20:00:00+07:00"
+    },
+    {
+     "id": "cam-on-nguoi-con-o-day",
+     "ten": "Cảm ơn người còn ở đây",
+     "luc": "Muốn cảm ơn ai đó",
+     "giay": 221,
+     "bia": "bai-10",
+     "am": "https://votrungtin.vn/nhac/cam-on-nguoi-con-o-day.mp3",
+     "ke": "",
+     "loi": [],
+     "ra": "2027-01-27T20:00:00+07:00"
+    },
+    {
+     "id": "ve-tay-khong-cung-la-ve",
+     "ten": "Về tay không cũng là về",
+     "luc": "Về quê với hai bàn tay trắng",
+     "giay": 221,
+     "bia": "bai-11",
+     "am": "https://votrungtin.vn/nhac/ve-tay-khong-cung-la-ve.mp3",
+     "ke": "",
+     "loi": [],
+     "ra": "2027-01-31T20:00:00+07:00"
+    },
+    {
+     "id": "giao-thua-toi-de-lai",
+     "ten": "Giao thừa, tôi để lại",
+     "luc": "Còn giận chính mình",
+     "giay": 241,
+     "bia": "bai-12",
+     "am": "https://votrungtin.vn/nhac/giao-thua-toi-de-lai.mp3",
+     "ke": "",
+     "loi": [],
+     "ra": "2027-02-05T20:00:00+07:00"
+    },
+    {
+     "id": "de-leo-nui",
+     "ten": "Dê leo núi",
+     "luc": "Cả đội đang leo dốc",
+     "giay": 272,
+     "bia": "bai-13",
+     "am": "https://votrungtin.vn/nhac/de-leo-nui.mp3",
+     "ke": "",
+     "loi": [],
+     "ra": "2027-02-06T09:00:00+07:00"
+    },
+    {
+     "id": "mung-mot-viec-nho",
+     "ten": "Mùng Một, việc nhỏ",
+     "luc": "Muốn bắt đầu lại",
+     "giay": 213,
+     "bia": "bai-14",
+     "am": "https://votrungtin.vn/nhac/mung-mot-viec-nho.mp3",
+     "ke": "",
+     "loi": [],
+     "ra": "2027-02-06T20:00:00+07:00"
+    }
+   ]
+  },
+  {
+   "id": "giao-viec",
+   "ten": "Giao việc và tin người",
+   "loai": "Nhạc sau giờ làm, mùa 1",
+   "bia": "bai-4",
+   "bai": [
+    {
+     "id": "trao-mot-chiec-chia-khoa",
+     "ten": "Trao một chiếc chìa khoá",
+     "luc": "Đang tập giao việc",
+     "giay": 238,
+     "bia": "bai-4",
+     "am": "https://votrungtin.vn/nhac/trao-mot-chiec-chia-khoa.mp3",
+     "video": "https://votrungtin.vn/app/video/trao-mot-chiec-chia-khoa.mp4",
+     "ke": "Bao năm người mở cửa đầu tiên luôn là mình. Rồi một sáng, chiếc chìa khoá được đặt lên bàn, trước một người còn bỡ ngỡ. Bài hát này kể buổi sáng ấy: tay hơi run, câu «để anh làm cho nhanh» phải nuốt vào, và ly nước đầu tiên chưa thật vừa. Trao việc là trao một phần lòng tin. Bài 52 «Giao việc sao cho khỏi phải làm lại» chỉ cách trao cho rõ.",
+     "loi": [
+      {
+       "nhan": "",
+       "dong": [
+        "Chiếc chìa khoá quen nằm trong túi áo",
+        "Bao năm rồi mình vẫn là người mở cửa",
+        "Sáng hôm nay mình đặt nó lên bàn",
+        "Trước một người còn bỡ ngỡ, chưa quen"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Mình dặn kỹ: kho này, két này",
+        "Giờ nào nhận hàng, khách nào hay ghé qua",
+        "Rồi nuốt vào câu «để anh làm cho nhanh»",
+        "Lùi một bước, mình học cách đứng xa"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Tay mình hơi run",
+        "Không phải vì sợ mất, mà vì sợ buông"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Trao một chiếc chìa khoá",
+        "Là trao cả một phần lòng tin",
+        "Có thể người làm khác mình đôi chút",
+        "Nhưng cánh cửa vẫn mở, ngày vẫn bình yên",
+        "Trao một chiếc chìa khoá",
+        "Để mình được nghỉ một buổi sáng thôi"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Hôm đầu tiên mình ngồi quán bên đường",
+        "Nhìn qua cửa kính, đèn bật đúng giờ",
+        "Có một ly pha chưa thật vừa",
+        "Mai mình nói riêng, nhẹ thôi, chẳng vội"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Người ta chỉ lớn khi được giữ",
+        "Một điều quan trọng ở trong tay",
+        "Mình cũng thế, ngày xưa ai đó",
+        "Đã trao mình chiếc chìa khoá đầu tiên"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Trao một chiếc chìa khoá",
+        "Là trao cả một phần lòng tin",
+        "Có thể người làm khác mình đôi chút",
+        "Nhưng cánh cửa vẫn mở, ngày vẫn bình yên",
+        "Trao một chiếc chìa khoá",
+        "Để mình được nghỉ một buổi sáng thôi"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Trao rồi, thì tin"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bài 52 · Giao việc sao cho khỏi phải làm lại",
+      "link": "https://votrungtin.vn/bai-viet/giao-viec-khoi-lam-lai.html"
+     }
+    },
+    {
+     "id": "hen-ngay-em-bao",
+     "ten": "Hẹn ngày em báo",
+     "luc": "Vừa nhận một việc khó",
+     "giay": 196,
+     "bia": "bai-5",
+     "am": "https://votrungtin.vn/nhac/hen-ngay-em-bao.mp3",
+     "video": "https://votrungtin.vn/app/video/hen-ngay-em-bao.mp4",
+     "ke": "Lần này bài hát đứng ở phía người được giao việc. Cô ấy hiểu sếp lo, nhưng mỗi tin nhắn «tới đâu rồi?» lại làm việc dừng giữa chừng. Điều cô xin rất nhỏ: hẹn trước ngày báo, có vướng thì nói liền, không đợi ai hỏi. Bài 53 «Theo việc mà không đứng sau lưng» chỉ cách đặt những điểm hẹn đó.",
+     "loi": [
+      {
+       "nhan": "",
+       "dong": [
+        "Anh giao em việc từ sáng thứ Hai",
+        "Dặn đủ năm điều, em đã ghi rồi",
+        "Đến trưa anh nhắn: «tới đâu rồi?»",
+        "Chiều anh lại hỏi, tối lại hỏi thôi"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Em không giận đâu, em hiểu anh lo",
+        "Việc này quan trọng, khách đang chờ",
+        "Nhưng mỗi tin nhắn là một lần",
+        "Em dừng tay giữa chừng, rối thêm một chút"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Anh ơi, mình hẹn nhau đi",
+        "Hẹn trước một ngày, đừng hỏi dồn em"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Hẹn ngày em báo anh nhé",
+        "Thứ Tư phần khó, thứ Sáu là xong",
+        "Có gì vướng em nói liền",
+        "Không đợi anh hỏi, không để anh mong",
+        "Hẹn ngày em báo anh nhé",
+        "Để anh yên lòng, để em được làm"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Nếu em lỡ chậm, anh đừng mắng vội",
+        "Hỏi giùm em phần nào đang khó nhất",
+        "Em sẽ nói thật, sớm hơn lần trước",
+        "Vì em biết anh hỏi để giúp, không để bắt lỗi"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Tin nhau đâu phải là buông",
+        "Tin là hẹn trước, rồi giữ lời hẹn"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Hẹn ngày em báo anh nhé",
+        "Thứ Tư phần khó, thứ Sáu là xong",
+        "Có gì vướng em nói liền",
+        "Không đợi anh hỏi, không để anh mong",
+        "Hẹn ngày em báo anh nhé",
+        "Để anh yên lòng, để em được làm"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Hẹn ngày, em báo"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bài 53 · Theo việc mà không đứng sau lưng",
+      "link": "https://votrungtin.vn/bai-viet/theo-viec-khong-soi.html"
+     }
+    },
+    {
+     "id": "loi-xin-loi-sau-cuoc-hop",
+     "ten": "Lời xin lỗi sau cuộc họp",
+     "luc": "Lỡ nặng lời với ai đó",
+     "giay": 253,
+     "bia": "bai-6",
+     "am": "https://votrungtin.vn/nhac/loi-xin-loi-sau-cuoc-hop.mp3",
+     "video": "https://votrungtin.vn/app/video/loi-xin-loi-sau-cuoc-hop.mp4",
+     "ke": "Cuộc họp tan, câu nói quá lời vẫn còn đứng giữa căn phòng. Người làm chủ đúng về con số nhưng sai về cách nói, và sai cả chỗ nói. Bài hát này là buổi chiều hôm ấy: một tin nhắn hẹn riêng, hai ly trà, nghe nhiều hơn nói, và một lời xin lỗi. Bài 54 «Góp ý để người ta sửa được» có khung năm bước để lần sau nói đúng ngay từ đầu.",
+     "loi": [
+      {
+       "nhan": "",
+       "dong": [
+        "Cuộc họp tan, ghế còn chưa xếp lại",
+        "Câu mình nói vẫn đứng giữa căn phòng",
+        "Trước cả nhóm, mình chỉ tay vào lỗi",
+        "Của một người đã cố hết lòng"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Mình về bàn, mở sổ ra rồi gấp",
+        "Con số đúng, nhưng cách nói thì sai",
+        "Người ta lặng im suốt buổi chiều",
+        "Ly cà phê chẳng ai rủ ai"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Làm chủ đâu có nghĩa là",
+        "Không bao giờ phải nói lời xin lỗi"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Cho anh xin lỗi",
+        "Vì đã nói lời đó trước mọi người",
+        "Chuyện cần sửa, mình ngồi riêng mà nói",
+        "Em làm được, anh biết, chỉ là anh vội",
+        "Cho anh xin lỗi",
+        "Để mai mình còn nhìn nhau như mọi ngày"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Mình nhắn tin: «Chiều nay em rảnh không?»",
+        "Hai ly trà, một góc bàn quen",
+        "Mình nói chậm, nghe nhiều hơn nói",
+        "Thì ra hôm ấy con em sốt cả đêm"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Có những lời không rút lại được",
+        "Nhưng có thể đặt cạnh một lời khác",
+        "Nhẹ hơn, thật hơn, và đúng lúc"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Cho anh xin lỗi",
+        "Vì đã nói lời đó trước mọi người",
+        "Chuyện cần sửa, mình ngồi riêng mà nói",
+        "Em làm được, anh biết, chỉ là anh vội",
+        "Cho anh xin lỗi",
+        "Để mai mình còn nhìn nhau như mọi ngày"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Cho anh xin lỗi"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bài 54 · Góp ý để người ta sửa được",
+      "link": "https://votrungtin.vn/bai-viet/gop-y-de-sua-duoc.html"
+     }
+    },
+    {
+     "id": "hai-ca-mot-quay",
+     "ten": "Hai ca, một quầy",
+     "luc": "Hai ca đang giận nhau",
+     "giay": 196,
+     "bia": "bai-7",
+     "am": "https://votrungtin.vn/nhac/hai-ca-mot-quay.mp3",
+     "video": "https://votrungtin.vn/app/video/hai-ca-mot-quay.mp4",
+     "ke": "Ca sáng nói ca tối để quầy bẩn. Ca tối nói ca sáng không châm hàng. Hai người giỏi chỉ còn nói chuyện qua tờ giấy dán trên tủ lạnh. Bài song ca này kể chuyện đó bằng giọng của cả hai, và kết lại bằng một điều rất đơn giản: thủ phạm là một ô trống trên tờ giao ca. Bài 55 «Hai người giỏi không nhìn mặt nhau» chỉ cách ngồi lại 30 phút để gỡ.",
+     "loi": [
+      {
+       "nhan": "Nam",
+       "dong": [
+        "Ca sáng anh đến, quầy còn dính đường",
+        "Khăn chưa giặt, tủ đá chưa đầy",
+        "Anh lau một mình, lòng hơi hậm hực",
+        "Ca tối đâu rồi, sao để thế này"
+       ]
+      },
+      {
+       "nhan": "Nữ",
+       "dong": [
+        "Ca tối em vào, hàng thì chưa châm",
+        "Sữa còn hai hộp, khách đứng chờ",
+        "Em chạy ra kho, lòng cũng tủi",
+        "Ca sáng ở đâu, sao chẳng ai lo"
+       ]
+      },
+      {
+       "nhan": "Song ca",
+       "dong": [
+        "Mình chỉ còn nói qua tờ giấy",
+        "Dán trên tủ lạnh, chữ nghiêng nghiêng"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc · Song ca",
+       "dong": [
+        "Hai ca, một quầy",
+        "Hai người giỏi mà chẳng nhìn nhau",
+        "Hoá ra chỉ là một ô trống",
+        "Trên tờ giao ca chẳng ai ghi vào",
+        "Hai ca, một quầy",
+        "Ngồi lại đi, rồi mình sẽ hiểu nhau"
+       ]
+      },
+      {
+       "nhan": "Nam",
+       "dong": [
+        "Anh cần quầy sạch lúc sáu giờ sáng"
+       ]
+      },
+      {
+       "nhan": "Nữ",
+       "dong": [
+        "Em cần hàng đầy trước giờ tan tầm"
+       ]
+      },
+      {
+       "nhan": "Song ca",
+       "dong": [
+        "Viết thêm hai dòng lên tờ giao ca",
+        "Ai lau, ai châm, ghi rõ hẳn hoi"
+       ]
+      },
+      {
+       "nhan": "Nữ",
+       "dong": [
+        "Không cần làm bạn thân đâu anh"
+       ]
+      },
+      {
+       "nhan": "Nam",
+       "dong": [
+        "Chỉ cần giao ca mà không chau mày"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc · Song ca",
+       "dong": [
+        "Hai ca, một quầy",
+        "Hai người giỏi mà chẳng nhìn nhau",
+        "Hoá ra chỉ là một ô trống",
+        "Trên tờ giao ca chẳng ai ghi vào",
+        "Hai ca, một quầy",
+        "Ngồi lại đi, rồi mình sẽ hiểu nhau"
+       ]
+      },
+      {
+       "nhan": "Song ca",
+       "dong": [
+        "Hai ca, một quầy"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bài 55 · Hai người giỏi không nhìn mặt nhau",
+      "link": "https://votrungtin.vn/bai-viet/go-xung-dot-trong-nhom.html"
+     }
+    },
+    {
+     "id": "ngay-dau-cua-nguoi-moi",
+     "ten": "Ngày đầu của người mới",
+     "luc": "Ngày đầu ở chỗ làm mới",
+     "giay": 184,
+     "bia": "bai-8",
+     "am": "https://votrungtin.vn/nhac/ngay-dau-cua-nguoi-moi.mp3",
+     "video": "https://votrungtin.vn/app/video/ngay-dau-cua-nguoi-moi.mp4",
+     "ke": "Ai cũng từng có một ngày đầu: đến sớm mười phút, áo mới ủi, không biết đứng chỗ nào, hỏi ai. Bài hát này kể ngày ấy bằng giọng một cô gái mới vào quán. Điều cô nhớ mãi rất nhỏ: một người chờ ở cửa, ba món cần học, và câu «sai cũng không sao, mình làm lại nữa». Bài 49 «Dạy việc bốn bước» và bài 11 về hội nhập chỉ cách chuẩn bị cho ngày đầu như vậy.",
+     "loi": [
+      {
+       "nhan": "",
+       "dong": [
+        "Em đứng ngoài cửa sớm hơn mười phút",
+        "Áo mới ủi, tay nắm chặt quai túi",
+        "Không biết vào rồi đứng chỗ nào",
+        "Không biết ai là người em nên hỏi"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Có chị ra mở cửa, cười rất hiền",
+        "«Em là bạn mới phải không, vào đi»",
+        "Chị đưa em tờ giấy một trang",
+        "Hôm nay học ba món thôi, chẳng cần gì hơn"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Chị pha trước, em nhìn theo",
+        "Rồi em pha, chị đứng kề bên"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Ngày đầu của người mới",
+        "Chỉ cần một người chờ ở cửa",
+        "Một cái tên, một chỗ để đứng",
+        "Một câu «sai cũng không sao, mình làm lại nữa»",
+        "Ngày đầu của người mới",
+        "Nhớ mãi cả đời, dù chỉ một ngày thôi"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Cuối ca chị hỏi: «Hôm nay em thấy sao?»",
+        "Em kể chỗ khó, chị ghi vào sổ",
+        "Mai em đến, chị bảo, mình học tiếp",
+        "Từng bước một, chẳng ai bắt em vội"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Mai này em cũng sẽ đứng ở cửa",
+        "Chờ một người mới, tay còn run run"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Ngày đầu của người mới",
+        "Chỉ cần một người chờ ở cửa",
+        "Một cái tên, một chỗ để đứng",
+        "Một câu «sai cũng không sao, mình làm lại nữa»",
+        "Ngày đầu của người mới",
+        "Nhớ mãi cả đời, dù chỉ một ngày thôi"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Sai cũng không sao, mình làm lại nữa"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bài 49 · Dạy một việc trong bốn bước",
+      "link": "https://votrungtin.vn/bai-viet/day-viec-bon-buoc.html"
+     }
+    }
+   ]
+  },
+  {
+   "id": "sau-gio-lam",
+   "ten": "Nhạc sau giờ làm",
+   "loai": "Ba bài mở đầu",
+   "bia": "bai-1",
+   "bai": [
+    {
+     "id": "den-con-sang-luc-nua-dem",
+     "ten": "Đèn còn sáng lúc nửa đêm",
+     "luc": "Còn thức với sổ sách",
+     "giay": 250,
+     "bia": "bai-1",
+     "am": "https://votrungtin.vn/nhac/den-con-sang-luc-nua-dem.mp3",
+     "video": "https://votrungtin.vn/app/video/den-con-sang-luc-nua-dem.mp4",
+     "ke": "Có những đêm cả công ty đã ngủ, chỉ còn một ô cửa sáng. Người ngồi đó đang đếm lại lương tháng tới, chuyến hàng sắp về, và những điều chưa biết nói với ai. Bài hát này viết cho những đêm như thế. Nó cũng là một lời tự hứa: rồi sẽ học cách trao bớt việc, để công ty không chỉ sáng bằng một ngọn đèn. Nếu bạn đang ở đúng đêm ấy, bài 52 «Giao việc sao cho khỏi phải làm lại» là bước đầu tiên.",
+     "loi": [
+      {
+       "nhan": "",
+       "dong": [
+        "Phố đã ngủ, chỉ còn một ô cửa",
+        "Ánh đèn vàng rơi xuống trang sổ tay",
+        "Những con số vẫn chưa chịu nằm yên",
+        "Như cơn mưa chưa dứt suốt hôm nay"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Nhóm chat lặng, điện thoại thôi rung",
+        "Chén trà nguội tự lúc nào không hay",
+        "Ai cũng ngủ, mình còn ngồi đếm lại",
+        "Lương tháng sau, chuyến hàng sắp về đây"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Đừng hỏi vì sao chưa về",
+        "Có những điều phải một mình nghĩ cho xong"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Đèn còn sáng lúc nửa đêm",
+        "Thay cho lời chưa nói cùng ai",
+        "Mình gánh nốt đêm nay một chút",
+        "Để sáng mai mọi người còn đủ việc, đủ ngày"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Rồi sẽ đến một ngày mình học được",
+        "Trao bớt đi những việc chẳng của mình",
+        "Tắt đèn sớm, về ăn bữa cơm nhà",
+        "Để công ty không chỉ sáng bằng một ngọn đèn"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Không ai thấy những đêm dài như thế",
+        "Mà cũng chẳng cần ai phải thấy đâu",
+        "Chỉ mong khi trời vừa hửng sáng",
+        "Mình còn đủ dịu dàng để chào nhau"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Đèn còn sáng lúc nửa đêm",
+        "Thay cho lời chưa nói cùng ai",
+        "Mình gánh nốt đêm nay một chút",
+        "Để sáng mai mọi người còn đủ việc, đủ ngày"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Tắt đèn thôi, ngày mai còn dài",
+        "Tắt đèn thôi, ngày mai còn dài"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bài 52 · Giao việc sao cho khỏi phải làm lại",
+      "link": "https://votrungtin.vn/bai-viet/giao-viec-khoi-lam-lai.html"
+     }
+    },
+    {
+     "id": "sang-thu-hai",
+     "ten": "Sáng thứ Hai",
+     "luc": "Sắp vào đầu tuần",
+     "giay": 236,
+     "bia": "bai-2",
+     "am": "https://votrungtin.vn/nhac/sang-thu-hai.mp3",
+     "video": "https://votrungtin.vn/app/video/sang-thu-hai.mp4",
+     "ke": "Sáng thứ Hai, danh sách việc dài hơn con đường đến chỗ làm. Có người đến muộn vì con ốm, có người im lặng sau quầy. Bài hát này dành cho người phải mở đầu tuần cho cả nhóm: chọn ba việc thay vì ôm hết, nói rõ ai làm gì và đến bao giờ, rồi để mọi người tự bước. Nếu muốn biến bài hát thành việc cụ thể, bài 51 «Họp xong, ai làm gì?» có khung họp 15 phút.",
+     "loi": [
+      {
+       "nhan": "",
+       "dong": [
+        "Sáu giờ mười, cà phê còn đắng",
+        "Danh sách việc dài hơn cả con đường",
+        "Tin nhắn cuối tuần chưa kịp đọc",
+        "Đã gọi tên mình giữa làn sương"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Có người đến muộn vì con ốm",
+        "Có người lặng im đứng sau quầy",
+        "Mình nhìn tấm bảng ba cột cũ",
+        "Chọn ba điều thôi cho tuần này"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Không phải việc nào cũng gấp",
+        "Không phải ai cũng cần mình nói to"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Sáng thứ Hai, mình mở cửa",
+        "Đón từng người như đón nắng sớm sang",
+        "Giao cho rõ, nghe cho hết",
+        "Rồi để mọi người tự bước nhẹ nhàng",
+        "Sáng thứ Hai, đừng vội vàng",
+        "Một tuần dài bắt đầu từ một câu chào"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Mười lăm phút họp đứng bên quầy",
+        "Ai làm việc gì, đến hạn bao giờ",
+        "Câu «cố gắng nhé» xin cất lại",
+        "Thay bằng tên người, bằng ngày giờ"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Có những tuần không như mình muốn",
+        "Có những lời lỡ nói hơi nhanh",
+        "Thì chiều thứ Sáu mình ngồi lại",
+        "Nói một câu xin lỗi cho lành"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Sáng thứ Hai, mình mở cửa",
+        "Đón từng người như đón nắng sớm sang",
+        "Giao cho rõ, nghe cho hết",
+        "Rồi để mọi người tự bước nhẹ nhàng",
+        "Sáng thứ Hai, đừng vội vàng",
+        "Một tuần dài bắt đầu từ một câu chào"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Một tuần dài bắt đầu từ một câu chào"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bài 51 · Họp xong, ai làm gì?",
+      "link": "https://votrungtin.vn/bai-viet/hop-ngan-ra-viec.html"
+     }
+    },
+    {
+     "id": "nguoi-o-lai-tu-hoi-con-nho",
+     "ten": "Người ở lại từ hồi còn nhỏ",
+     "luc": "Nhớ người đi cùng từ đầu",
+     "giay": 243,
+     "bia": "bai-3",
+     "am": "https://votrungtin.vn/nhac/nguoi-o-lai-tu-hoi-con-nho.mp3",
+     "video": "https://votrungtin.vn/app/video/nguoi-o-lai-tu-hoi-con-nho.mp4",
+     "ke": "Công ty nào cũng có những người đến khi chưa ai biết tên, lương chưa nhiều, quy trình chưa có, chỉ có niềm tin. Bài hát này là lời cảm ơn họ. Nó cũng nhắc người làm chủ một điều khó hơn: khi công ty đã lớn, người mới giỏi hơn và trẻ hơn, thì giữ người cũ phải bằng một con đường để họ lớn thêm, không chỉ bằng tình cảm. Bộ tài liệu «Lộ trình thăng tiến và phiếu nghỉ việc» là nơi bắt đầu con đường ấy.",
+     "loi": [
+      {
+       "nhan": "",
+       "dong": [
+        "Ngày ấy công ty chỉ là căn phòng",
+        "Bàn ghế mượn, quạt kêu suốt trưa hè",
+        "Người đến khi chưa ai biết tên mình",
+        "Lương chưa nhiều mà vẫn ngồi lại nghe"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Có những đêm cùng chất hàng lên xe",
+        "Mưa ướt vai mà cười như không có gì",
+        "Những ngày đầu chẳng có quy trình nào",
+        "Chỉ có người tin, và người không đi"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Cảm ơn người đã ở lại",
+        "Khi mọi thứ còn nhỏ bé, chênh vênh",
+        "Công ty lớn lên bằng nhiều thứ lắm",
+        "Nhưng trước hết bằng những bàn tay quen"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Giờ có sơ đồ, có chức danh, quy trình",
+        "Người mới đến giỏi hơn, trẻ hơn",
+        "Giữ người cũ đâu chỉ bằng lời thương",
+        "Mà bằng một con đường cho người lớn hơn"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Nếu một ngày người chọn bước đi",
+        "Mình vẫn mở cửa, tiễn bằng hai tay",
+        "Vì những năm ấy đã thành một phần",
+        "Trong từng viên gạch của căn nhà này"
+       ]
+      },
+      {
+       "nhan": "Điệp khúc",
+       "dong": [
+        "Cảm ơn người đã ở lại",
+        "Khi mọi thứ còn nhỏ bé, chênh vênh",
+        "Công ty lớn lên bằng nhiều thứ lắm",
+        "Nhưng trước hết bằng những bàn tay quen"
+       ]
+      },
+      {
+       "nhan": "",
+       "dong": [
+        "Những bàn tay quen"
+       ]
+      }
+     ],
+     "doc": {
+      "ten": "Bộ «Lộ trình thăng tiến và phiếu nghỉ việc» (miễn phí qua email)",
+      "link": "https://votrungtin.vn/tai-lieu.html"
+     }
+    }
+   ]
+  }
+ ],
+ "tamTrang": [
+  {
+   "id": "met",
+   "ten": "Mệt và lo nhiều thứ",
+   "bia": "bai-12",
+   "bai": [
+    "den-con-sang-luc-nua-dem",
+    "so-cuoi-nam",
+    "giao-thua-toi-de-lai"
+   ]
+  },
+  {
+   "id": "suc",
+   "ten": "Cần thêm sức đi tiếp",
+   "bia": "bai-13",
+   "bai": [
+    "de-leo-nui",
+    "sang-thu-hai",
+    "mung-mot-viec-nho",
+    "so-cuoi-nam"
+   ]
+  },
+  {
+   "id": "nho-nha",
+   "ten": "Nhớ nhà, nhớ người",
+   "bia": "bai-11",
+   "bai": [
+    "ve-tay-khong-cung-la-ve",
+    "cam-on-nguoi-con-o-day",
+    "nguoi-o-lai-tu-hoi-con-nho"
+   ]
+  },
+  {
+   "id": "co-chuyen",
+   "ten": "Vừa có chuyện với ai đó",
+   "bia": "bai-7",
+   "bai": [
+    "loi-xin-loi-sau-cuoc-hop",
+    "hai-ca-mot-quay",
+    "hen-ngay-em-bao"
+   ]
+  },
+  {
+   "id": "viec-moi",
+   "ten": "Bắt đầu một việc mới",
+   "bia": "bai-14",
+   "bai": [
+    "ngay-dau-cua-nguoi-moi",
+    "trao-mot-chiec-chia-khoa",
+    "mung-mot-viec-nho",
+    "hen-ngay-em-bao"
+   ]
+  }
+ ],
+ "podcast": []
+}
