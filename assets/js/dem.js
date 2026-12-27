@@ -1,9 +1,12 @@
-/* votrungtin.vn — hiện số lượt xem lấy từ GoatCounter (số trễ tối đa 4 giờ). Không lấy được số thì để ẩn. */
+/* votrungtin.vn — hiện số lượt xem lấy từ GoatCounter (số trễ khoảng nửa giờ). Không lấy được số thì để ẩn. */
 (function () {
   var ma = document.currentScript.dataset.ma, c = document.querySelector('link[rel="canonical"]');
   var duong = c ? new URL(c.href).pathname : location.pathname;
+  /* GoatCounter giữ mỗi câu hỏi 4 giờ, nên số 0 đầu ngày kẹt tới trưa. Ngày kết thúc luôn nằm ở
+     tương lai (không đổi kết quả) và đổi mỗi nửa giờ, nhờ vậy trang nhận được số mới. */
+  var luc = Date.now(), den = new Date(luc + (2 + Math.floor(luc % 864e5 / 18e5)) * 864e5).toISOString().slice(0, 10);
   function lay(p, tu) {
-    return fetch('https://' + ma + '.goatcounter.com/counter/' + encodeURIComponent(p) + '.json?start=' + tu)
+    return fetch('https://' + ma + '.goatcounter.com/counter/' + encodeURIComponent(p) + '.json?start=' + tu + '&end=' + den)
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (d) { return d ? +String(d.count).replace(/\D/g, '') : 0; })
       .catch(function () { return 0; });
